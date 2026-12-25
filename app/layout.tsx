@@ -1,8 +1,9 @@
 import type { Metadata, Viewport } from "next";
-import { Albert_Sans } from "next/font/google";
+import { Archivo } from "next/font/google";
 import "./globals.css";
 
-const albert = Albert_Sans({ variable: "--font-albert", subsets: ["latin"] });
+// One variable family: normal width for text, wide for the display headlines.
+const archivo = Archivo({ variable: "--font-archivo", subsets: ["latin"], style: ["normal", "italic"], axes: ["wdth"] });
 
 export const metadata: Metadata = {
   other: { "claude:search": "Design preview of an LG Subscribe sales website in Bahasa Malaysia and English: product catalogue, product page, layered air purifier view, combo price calculator and WhatsApp enquiry links." },
@@ -25,7 +26,7 @@ export const viewport: Viewport = { width: "device-width", initialScale: 1, view
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="ms" className={albert.variable}>
+    <html lang="ms" className={archivo.variable}>
       <body>{children}</body>
     </html>
   );

@@ -41,7 +41,7 @@ export default function Catalogue({ route, onAdd, cart }: { route: string; onAdd
   }, [shown]);
 
   return (
-    <section id="products" className="glass-bg py-10">
+    <section id="products" className="glass-bg pb-10 pt-28">
       <div className="wrap">
       <h1 className="h2">{t("LG Subscribe: semua produk")}</h1>
       <p className="mt-3 text-graphite">{t("{m} model ({s} SKU) dengan harga sewa bulanan. Harga cash untuk air purifier dan water purifier sahaja.", { m: models.length, s: products.length })}</p>

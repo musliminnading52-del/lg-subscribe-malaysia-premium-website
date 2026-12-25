@@ -5,7 +5,7 @@ import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { MAPS_URL, waGeneral } from "@/lib/catalog";
 
-const Chat = () => (
+export const Chat = () => (
   <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
     <path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
     <path d="M9.1 7.8c.5 0 .9.1 1.1.6l.7 1.7-.7.9c.7 1.400 1.800 2.500 3.200 3.100l.8-.8 1.700.8c.3.2.4.5.3.9-.3.9-1.100 1.400-2 1.400-3.200 0-6.600-3.400-6.600-6.400 0-1 .6-2.200 1.500-2.200Z" fill="currentColor" />

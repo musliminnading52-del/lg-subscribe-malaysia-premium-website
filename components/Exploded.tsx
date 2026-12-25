@@ -24,7 +24,7 @@ export default function Exploded({ teaser = false }: { teaser?: boolean }) {
   useEffect(() => {
     const mm = gsap.matchMedia(root);
     mm.add("(prefers-reduced-motion: no-preference)", () => {
-      const tl = gsap.timeline({ scrollTrigger: { trigger: root.current, start: "top top+=64", end: "+=170%", pin: true, scrub: 0.6, invalidateOnRefresh: true } });
+      const tl = gsap.timeline({ scrollTrigger: { trigger: root.current, start: "top top", end: "+=170%", pin: true, scrub: 0.6, invalidateOnRefresh: true } });
       tl.fromTo(".l-cover", { xPercent: 66, yPercent: 0 }, { xPercent: 0, yPercent: -3, duration: 1, ease: "power1.inOut" })
         .fromTo(".l-inner", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 0.05)
         .fromTo(".l-filter", { opacity: 0, xPercent: -88, yPercent: -4, scale: 0.72 }, { opacity: 1, xPercent: 0, yPercent: 0, scale: 1, duration: 1, ease: "power1.inOut" }, 0.75)
@@ -39,13 +39,13 @@ export default function Exploded({ teaser = false }: { teaser?: boolean }) {
 
   return (
     <section ref={root} className="bg-ink text-white">
-      <div className="wrap flex min-h-[calc(100svh-4rem)] flex-col justify-center gap-3 py-3 max-md:min-h-[calc(100svh-4rem-4.75rem)] md:gap-5 md:py-6">
+      <div className="wrap flex min-h-svh flex-col justify-center gap-3 pb-3 pt-16 max-md:min-h-[calc(100svh-4.75rem)] md:gap-5 md:pb-6 md:pt-20">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <h2 className="max-w-xl text-2xl font-extrabold md:text-[3.2rem]">{t("Lihat apa yang membersihkan udara anda")}</h2>
           <p className="max-w-sm text-sm text-white/65 max-md:sr-only md:text-base">{t("LG PuriCare 360° HIT. Skrol untuk buka lapisan, tekan nama bahagian untuk penerangan.")}</p>
         </div>
 
-        <div className="relative mx-auto h-[28svh] w-full max-w-4xl md:h-[min(42svh,430px)]">
+        <div className="relative mx-auto h-[28svh] w-full max-w-4xl md:h-[min(39svh,430px)]">
           <div className={`l-cover absolute left-[2%] top-[4%] h-[92%] w-[29%] cursor-pointer ${layer(["cover"])}`} {...handlers("cover")}>
             <img src="img/x-cover.webp" alt="Cover luar penapis udara" className="size-full object-contain" />
           </div>

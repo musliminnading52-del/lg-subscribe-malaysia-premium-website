@@ -7,15 +7,15 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { CATEGORIES, LG_URL, MAPS_URL, bySlug, waGeneral, best } from "@/lib/catalog";
 import type { Plan } from "@/lib/pricing";
-import Hero from "./Hero";
-import Categories, { ICONS } from "./Categories";
+import { Hello, Hero, Intro, Picks, Services } from "./Home";
+import { ICONS } from "./Categories";
 import { Benefits, Faq, HowItWorks } from "./Info";
 import Catalogue from "./Catalogue";
 import ProductDetail from "./ProductDetail";
 import Exploded from "./Exploded";
 import Reviews from "./Reviews";
 import Delivery, { type Order } from "./Delivery";
-import Manager from "./Manager";
+import Manager, { Chat } from "./Manager";
 import { LANGS, setLang, t, type Lang } from "@/lib/i18n";
 import { Fragment } from "react";
 import Calculator, { type Item } from "./Calculator";
@@ -116,38 +116,34 @@ export default function Site() {
   return (
     <MotionConfig reducedMotion="user">
       <Fragment key={lang}>
-      <header className="fixed inset-x-0 top-0 z-50 border-b border-line bg-white/85 pt-[env(safe-area-inset-top)] backdrop-blur-md">
-        <div className="wrap flex h-16 items-center gap-3 !max-w-[1360px] sm:gap-5">
-          <a href="#home" className="shrink-0 leading-none">
-            <img src="img/logo.png" alt="LG Subscribe" width={541} height={109} className="h-6 w-auto" />
-            <span className="mt-1 block text-[11px] text-graphite">Ahmad Hanafi, LG Senior Manager</span>
-          </a>
-          <nav aria-label="Menu utama" className={`hidden flex-1 justify-center gap-3 whitespace-nowrap text-[13px] font-semibold min-[1440px]:gap-4 ${lang === "ta" ? "" : "xl:flex"}`}>
-            {NAV.map(([id, label]) => (
-              <a key={id} href={`#${id}`} aria-current={route === id ? "page" : undefined} className="py-2 hover:text-red aria-[current=page]:text-red">
-                {t(label)}{id === "calculator" && units > 0 && ` (${units})`}
-              </a>
-            ))}
-          </nav>
-          <select value={lang} onChange={(e) => switchLang(e.target.value as Lang)} aria-label={t("Bahasa")} className="field ml-auto !min-h-9 cursor-pointer !px-2 !text-sm font-semibold">
+      {/* Logo at the top left, a floating pill at the top right, and a full-screen menu. */}
+      <header>
+        <a href="#home" className="fixed left-3 top-[calc(.75rem+env(safe-area-inset-top))] z-50 rounded-2xl bg-white px-3 py-2 leading-none shadow-lg md:left-6">
+          <img src="img/logo.png" alt="LG Subscribe" width={541} height={109} className="h-6 w-auto" />
+          <span className="mt-1 block text-[10px] font-semibold text-graphite max-sm:sr-only">Ahmad Hanafi, LG Senior Manager</span>
+        </a>
+        <div className="fixed right-3 top-[calc(.75rem+env(safe-area-inset-top))] z-50 flex items-center gap-2 rounded-full bg-white p-1.5 pl-4 text-ink shadow-lg md:right-6">
+          <button className="cursor-pointer text-sm font-extrabold uppercase" aria-expanded={menu} onClick={() => setMenu(!menu)}>{t(menu ? "Tutup" : "Menu")}</button>
+          <select value={lang} onChange={(e) => switchLang(e.target.value as Lang)} aria-label={t("Bahasa")} className="h-10 cursor-pointer rounded-full bg-mist px-2 text-sm font-semibold">
             {LANGS.map(([id, label]) => <option key={id} value={id}>{label}</option>)}
           </select>
-          <a href={waGeneral()} target="_blank" rel="noopener" className="link hidden text-sm md:inline">WhatsApp</a>
-          <button className={`link text-sm ${lang === "ta" ? "" : "xl:hidden"}`} aria-expanded={menu} onClick={() => setMenu(!menu)}>{t(menu ? "Tutup" : "Menu")}</button>
+          <a href={waGeneral()} target="_blank" rel="noopener" aria-label="WhatsApp" className="grid size-10 place-content-center rounded-full bg-[#25d366] text-white transition-transform hover:scale-110"><Chat /></a>
         </div>
         {menu && (
-          <nav aria-label="Menu mudah alih" data-lenis-prevent className={`wrap max-h-[75vh] overflow-auto border-t border-line bg-white py-3 ${lang === "ta" ? "" : "xl:hidden"}`}>
-            {NAV.map(([id, label]) => (
-              <a key={id} href={`#${id}`} onClick={() => setMenu(false)} className="block border-b border-line py-3.5 text-lg font-bold last:border-0">
-                {t(label)}{id === "calculator" && units > 0 && ` (${units})`}
-              </a>
-            ))}
+          <nav aria-label="Menu utama" data-lenis-prevent className="fixed inset-0 z-40 overflow-auto bg-ink px-6 pb-28 pt-28 text-white">
+            <div className="wrap !px-0">
+              {NAV.map(([id, label]) => (
+                <a key={id} href={`#${id}`} onClick={() => setMenu(false)} aria-current={route === id ? "page" : undefined} className="menu-link block border-b border-white/15 py-3 hover:text-red-bright aria-[current=page]:text-red-bright">
+                  {t(label)}{id === "calculator" && units > 0 && ` (${units})`}
+                </a>
+              ))}
+            </div>
           </nav>
         )}
       </header>
 
       <AnimatePresence mode="wait">
-        <motion.main key={view} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.25 }} className="pt-16" onAnimationComplete={(to) => { if ((to as { opacity: number }).opacity === 1) { shown.current = view; go(); } }}>
+        <motion.main key={view} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.25 }} onAnimationComplete={(to) => { if ((to as { opacity: number }).opacity === 1) { shown.current = view; go(); } }}>
           {product ? (
             <ProductDetail product={product} onAdd={add} />
           ) : listing ? (
@@ -155,8 +151,10 @@ export default function Site() {
           ) : (
             <>
               <Hero />
-              <Categories />
+              <Intro />
               <Reviews />
+              <Services />
+              <Picks />
               <Benefits />
               <Exploded teaser />
               <HowItWorks />
@@ -165,6 +163,7 @@ export default function Site() {
             </>
           )}
           <Manager />
+          <Hello href={waGeneral()} />
         </motion.main>
       </AnimatePresence>
 

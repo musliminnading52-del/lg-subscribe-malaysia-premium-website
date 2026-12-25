@@ -48,7 +48,7 @@ export default function ProductDetail({ product: p, onAdd }: { product: Product;
 
   return (
     <>
-      <div className="wrap pt-6"><a href={`#${p.category}`} className="link text-sm">{t("Kembali ke {name}", { name: t(categoryName(p.category)) })}</a></div>
+      <div className="wrap pt-24"><a href={`#${p.category}`} className="link text-sm">{t("Kembali ke {name}", { name: t(categoryName(p.category)) })}</a></div>
       <div className="glass-bg">
       <section className="wrap grid gap-10 py-8 lg:grid-cols-[1.15fr_1fr] lg:items-start">
         <div className="min-w-0 lg:sticky lg:top-20">
