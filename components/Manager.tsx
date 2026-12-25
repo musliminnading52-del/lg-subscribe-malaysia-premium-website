@@ -1,4 +1,5 @@
 "use client";
+import { t } from "@/lib/i18n";
 /* eslint-disable @next/next/no-img-element */
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
@@ -37,9 +38,9 @@ export default function Manager() {
         <div className="who mt-7 flex flex-wrap items-center gap-6">
           <span className="relative inline-flex">
             <span aria-hidden="true" className="absolute inset-0 animate-[ring_1.8s_ease-out_infinite] rounded-full bg-red motion-reduce:hidden" />
-            <a href={waGeneral} target="_blank" rel="noopener" className="btn relative gap-2 transition-transform hover:scale-105"><Chat />WhatsApp now</a>
+            <a href={waGeneral()} target="_blank" rel="noopener" className="btn relative gap-2 transition-transform hover:scale-105"><Chat />{t("WhatsApp now")}</a>
           </span>
-          <a href={MAPS_URL} target="_blank" rel="noopener" className="link">Arah di Google Maps</a>
+          <a href={MAPS_URL} target="_blank" rel="noopener" className="link">{t("Arah di Google Maps")}</a>
         </div>
         <img src="img/store.jpg" alt="Bahagian hadapan kedai LG Subscribe, lot F-17" width={768} height={326} loading="lazy" className="who mt-10 w-full max-w-lg rounded-md" />
       </div>

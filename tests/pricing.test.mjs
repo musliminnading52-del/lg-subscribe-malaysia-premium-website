@@ -65,3 +65,16 @@ test("only air and water purifiers carry a cash price", () => {
     assert.ok(!p.cash && !p.was && p.plans.length && !p.plans.some((s) => s.prices.outright), p.model);
   }
 });
+
+test("every phrase has English, Chinese and Tamil with the same placeholders", () => {
+  const dict = JSON.parse(fs.readFileSync(new URL("../data/i18n.json", import.meta.url)));
+  const marks = (s) => (s.match(/\{\w+\}/g) ?? []).sort().join();
+  for (const [key, row] of Object.entries(dict)) {
+    assert.ok(row.length >= 3, key);
+    for (const text of row) assert.ok(text && marks(text) === marks(key), `${key} -> ${text}`);
+  }
+  const dir = new URL("../components/", import.meta.url);
+  for (const file of fs.readdirSync(dir)) {
+    for (const [, key] of fs.readFileSync(new URL(file, dir), "utf8").matchAll(/\bt\("([^"]+)"/g)) assert.ok(dict[key], `${file}: ${key}`);
+  }
+});

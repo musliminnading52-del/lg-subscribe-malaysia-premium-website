@@ -1,4 +1,5 @@
 "use client";
+import { t } from "@/lib/i18n";
 /* eslint-disable @next/next/no-img-element */
 import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
@@ -40,8 +41,8 @@ export default function Exploded({ teaser = false }: { teaser?: boolean }) {
     <section ref={root} className="bg-ink text-white">
       <div className="wrap flex min-h-[calc(100svh-4rem)] flex-col justify-center gap-3 py-3 max-md:min-h-[calc(100svh-4rem-4.75rem)] md:gap-5 md:py-6">
         <div className="flex flex-wrap items-end justify-between gap-3">
-          <h2 className="max-w-xl text-2xl font-extrabold md:text-[3.2rem]">Lihat apa yang membersihkan udara anda</h2>
-          <p className="max-w-sm text-sm text-white/65 max-md:sr-only md:text-base">LG PuriCare 360° HIT. Skrol untuk buka lapisan, tekan nama bahagian untuk penerangan.</p>
+          <h2 className="max-w-xl text-2xl font-extrabold md:text-[3.2rem]">{t("Lihat apa yang membersihkan udara anda")}</h2>
+          <p className="max-w-sm text-sm text-white/65 max-md:sr-only md:text-base">{t("LG PuriCare 360° HIT. Skrol untuk buka lapisan, tekan nama bahagian untuk penerangan.")}</p>
         </div>
 
         <div className="relative mx-auto h-[28svh] w-full max-w-4xl md:h-[min(42svh,430px)]">
@@ -63,18 +64,18 @@ export default function Exploded({ teaser = false }: { teaser?: boolean }) {
           <div className="grid grid-cols-2 gap-x-5">
             {PARTS.map((p) => (
               <button key={p.id} aria-pressed={(focus ?? "filter") === p.id} className="tag cursor-pointer border-t-2 border-white/20 py-1.5 text-left text-xs font-bold md:py-2 text-white/60 aria-pressed:border-red aria-pressed:text-white md:text-base" onFocus={() => setActive(p.id)} {...handlers(p.id)}>
-                {p.name}
+                {t(p.name)}
               </button>
             ))}
           </div>
           <div aria-live="polite" className="min-h-24 md:min-h-28">
-            <p className="text-sm md:text-lg">{part.does}</p>
-            <p className="mt-2 text-xs text-white/65 md:text-base">{part.why}</p>
+            <p className="text-sm md:text-lg">{t(part.does)}</p>
+            <p className="mt-2 text-xs text-white/65 md:text-base">{t(part.why)}</p>
           </div>
         </div>
         <div className="flex flex-wrap justify-between gap-3 text-xs text-white/50">
-          <p>Ilustrasi berlapis menggunakan foto rasmi LG. Susunan dan skala bukan lukisan teknikal.</p>
-          {teaser && <a href="#p-as60ghbt0-aml" className="link text-sm text-white">Lihat butiran produk ini</a>}
+          <p>{t("Ilustrasi berlapis menggunakan foto rasmi LG. Susunan dan skala bukan lukisan teknikal.")}</p>
+          {teaser && <a href="#p-as60ghbt0-aml" className="link text-sm text-white">{t("Lihat butiran produk ini")}</a>}
         </div>
       </div>
     </section>

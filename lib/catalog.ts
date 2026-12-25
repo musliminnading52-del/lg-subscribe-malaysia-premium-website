@@ -1,4 +1,5 @@
 import data from "@/data/catalog.json";
+import { t } from "./i18n";
 import { headline, type Plan, type Segment, type Service } from "./pricing";
 
 export type Product = {
@@ -32,7 +33,7 @@ export const variantLabel = (p: Product) => p.colour ?? p.name.match(/, ([^,]+)$
 export function size(p: Product): string[] {
   const capacity = p.name.match(/\d+(\.\d+)?\s*(inch|″)|\d+(\/\d+)?(\.\d+)?\s*kg|\d\.\d\s*HP|\b\d{2,3}\s*L\b/i)?.[0];
   const dimension = p.specs.flatMap((g) => g[1] as string[][]).find(([k]) => /dimension/i.test(k) && !/pack|ship|carton|door/i.test(k));
-  return [capacity, dimension && `${dimension[1]} mm (L x T x D)`].filter((x): x is string => Boolean(x));
+  return [capacity, dimension && `${dimension[1]} mm ${t("(L x T x D)")}`].filter((x): x is string => Boolean(x));
 }
 
 /** Only categories that have a verified price are listed. */
@@ -47,7 +48,7 @@ export const CATEGORIES = [
 export const categoryName = (id: string) => CATEGORIES.find((c) => c[0] === id)?.[1] ?? id;
 
 export const serviceLabel = (s: string) =>
-  ({
+  t({
     "Regular Service (6M)": "Servis lawatan setiap 6 bulan",
     "Regular Service (12M)": "Servis lawatan setiap 12 bulan",
     "Regular Service (24M)": "Servis lawatan setiap 24 bulan",
@@ -56,7 +57,7 @@ export const serviceLabel = (s: string) =>
     "Self Service (12M)": "Self-service (12M)",
     "Warranty With No Service": "Warranty sahaja, tiada servis berkala",
     "Regular Visit (24M)": "Lawatan setiap 24 bulan",
-  })[s] ?? s;
+  }[s] ?? s);
 
 export const offerLabel = { promo: "Harga promosi", normal: "Harga biasa", combo: "Harga combo", tradein: "Trade-in" };
 
@@ -64,7 +65,9 @@ export const rm = (n: number) => `RM${n.toLocaleString("en-MY")}`;
 
 export function describe(segments: Segment[]) {
   const [first, next] = segments;
-  return next ? `${rm(first.amount)} untuk ${first.months} bulan pertama, kemudian ${rm(next.amount)}` : `${rm(first.amount)} sebulan sepanjang kontrak`;
+  return next
+    ? t("{a} untuk {m} bulan pertama, kemudian {b}", { a: rm(first.amount), m: first.months, b: rm(next.amount) })
+    : t("{a} sebulan sepanjang kontrak", { a: rm(first.amount) });
 }
 
 /** Cheapest unconditional rental, or undefined for products LG does not rent. */
@@ -76,22 +79,26 @@ export const hasCash = (p: Product) => p.kind === "water" || p.kind === "air-pur
 /** Cash price: lg.com's selling price, otherwise the price card's outright figure. */
 export function cash(p: Product): { amount: number; label: string; from: boolean } | null {
   if (!hasCash(p)) return null;
-  if (p.cash) return { amount: p.cash, label: "Harga cash di lg.com", from: false };
+  if (p.cash) return { amount: p.cash, label: t("Harga cash di lg.com"), from: false };
   const outright = [...new Set(p.plans.flatMap((s) => (s.prices.outright ? [s.prices.outright] : [])))];
-  return outright.length ? { amount: Math.min(...outright), label: "Harga outright (kad harga)", from: outright.length > 1 } : null;
+  return outright.length ? { amount: Math.min(...outright), label: t("Harga outright (kad harga)"), from: outright.length > 1 } : null;
 }
 
 export const WA_NUMBER = "601137189770";
 export const wa = (text: string) => `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`;
-export const waGeneral = wa("Assalammualaikum, saya berminat dengan LG Subscribe. Boleh bantu saya untuk penerangan lanjut?");
+export const waGeneral = () => wa(t("Assalammualaikum, saya berminat dengan LG Subscribe. Boleh bantu saya untuk penerangan lanjut?"));
 export const waProduct = (p: Product, plan?: Plan, segments?: Segment[]) => {
   const c = cash(p);
-  return wa(
-    `Assalammualaikum, saya berminat dengan ${segments ? "LG Subscribe" : "produk LG ini"}.\nProduct: ${p.name}\nModel: ${p.model}` +
-      (plan && segments ? `\nMonthly Price: ${describe(segments)}\nPlan: ${plan.term} tahun, ${serviceLabel(plan.service)}, ${offerLabel[plan.offer]}` : "") +
-      (c ? `\n${c.label}: ${c.from ? "dari " : ""}${rm(c.amount)}` : "") +
-      "\nSaya ingin mendapatkan maklumat lanjut.",
-  );
+  const lines = [
+    t(segments ? "Assalammualaikum, saya berminat dengan LG Subscribe." : "Assalammualaikum, saya berminat dengan produk LG ini."),
+    `${t("Product")}: ${p.name}`,
+    `${t("Model")}: ${p.model}`,
+    plan && segments && `${t("Monthly Price")}: ${describe(segments)}`,
+    plan && segments && `${t("Plan")}: ${t("{n} tahun", { n: plan.term })}, ${serviceLabel(plan.service)}, ${t(offerLabel[plan.offer])}`,
+    c && `${c.label}: ${c.from ? t("dari {a}", { a: rm(c.amount) }) : rm(c.amount)}`,
+    t("Saya ingin mendapatkan maklumat lanjut."),
+  ];
+  return wa(lines.filter(Boolean).join("\n"));
 };
 
 export const MAPS_URL = "https://share.google/Ij24mcssMBHLELa7i";

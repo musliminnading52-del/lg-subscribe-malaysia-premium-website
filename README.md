@@ -17,3 +17,5 @@ LG Subscribe Kota Bharu (design preview).
 
 A new card may move columns or change promo names; then update `STD`/`BOT` in `scripts/prices.py` and the promo
 dates in `lib/pricing.ts`. Names and key points written by hand: `data/preview.json`.
+
+Languages: BM, English, 中文, தமிழ். Text in the code is the key; translations are in `data/i18n.json`.

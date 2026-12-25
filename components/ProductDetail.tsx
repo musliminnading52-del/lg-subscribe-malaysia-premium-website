@@ -1,4 +1,5 @@
 "use client";
+import { getLang, t } from "@/lib/i18n";
 /* eslint-disable @next/next/no-img-element */
 import { useState } from "react";
 import { best, cash, hasCash, categoryName, describe, offerLabel, rm, serviceLabel, size, variantLabel, variants, waProduct, type Product } from "@/lib/catalog";
@@ -47,7 +48,7 @@ export default function ProductDetail({ product: p, onAdd }: { product: Product;
 
   return (
     <>
-      <div className="wrap pt-6"><a href={`#${p.category}`} className="link text-sm">Kembali ke {categoryName(p.category)}</a></div>
+      <div className="wrap pt-6"><a href={`#${p.category}`} className="link text-sm">{t("Kembali ke {name}", { name: t(categoryName(p.category)) })}</a></div>
       <div className="glass-bg">
       <section className="wrap grid gap-10 py-8 lg:grid-cols-[1.15fr_1fr] lg:items-start">
         <div className="min-w-0 lg:sticky lg:top-20">
@@ -68,50 +69,50 @@ export default function ProductDetail({ product: p, onAdd }: { product: Product;
         </div>
 
         <div>
-          <p className="font-semibold text-red">{categoryName(p.category)}</p>
+          <p className="font-semibold text-red">{t(categoryName(p.category))}</p>
           <h1 className="mt-2 text-[clamp(2rem,4vw,3.25rem)] font-extrabold">{p.name}</h1>
-          <p className="mt-2 text-graphite">Model {p.model}{p.colour && `, warna ${p.colour}`}</p>
-          {size(p).length > 0 && <p className="mt-2 font-bold">Saiz: {size(p).join(", ")}</p>}
+          <p className="mt-2 text-graphite">{t("Model")} {p.model}{p.colour && `, ${t("warna {c}", { c: p.colour })}`}</p>
+          {size(p).length > 0 && <p className="mt-2 font-bold">{t("Saiz: {size}", { size: size(p).join(", ") })}</p>}
           {variants(p).length > 1 && (
-            <nav aria-label="Pilihan warna atau kod" className="mt-4 flex flex-wrap gap-2">
+            <nav aria-label={t("Pilihan warna atau kod")} className="mt-4 flex flex-wrap gap-2">
               {variants(p).map((v) => (
                 <a key={v.slug} href={`#p-${v.slug}`} aria-current={v.slug === p.slug ? "true" : undefined} className="field inline-flex items-center aria-[current=true]:border-ink aria-[current=true]:bg-ink aria-[current=true]:font-bold aria-[current=true]:text-white">{variantLabel(v)}</a>
               ))}
             </nav>
           )}
           <ul className="mt-5 grid gap-x-6 sm:grid-cols-2">
-            {p.usps.map((u) => <li key={u} className="border-t border-line py-2 font-semibold">{u}</li>)}
+            {p.usps.map((u) => <li key={u} className="border-t border-line py-2 font-semibold">{t(u)}</li>)}
           </ul>
 
           <div className="glass mt-6 p-5 sm:p-7">
             {segments ? (
               <>
-                <p className="text-sm text-graphite">Sewa bulanan</p>
-                <p className="text-6xl font-extrabold tracking-tight" aria-live="polite">{rm(segments[0].amount)}<span className="text-lg font-semibold"> / bulan</span></p>
+                <p className="text-sm text-graphite">{t("Sewa bulanan")}</p>
+                <p className="text-6xl font-extrabold tracking-tight" aria-live="polite">{rm(segments[0].amount)}<span className="text-lg font-semibold"> {t("/ bulan")}</span></p>
                 <p className="mt-2 font-semibold">{describe(segments)}.</p>
-                {group("Tempoh kontrak", terms(p.plans, plan.service), plan.term, (t) => `${t} tahun`, (term) => choose({ term }))}
-                {group("Jenis servis", p.plans.filter((s) => terms(p.plans, s.service).length).map((s) => s.service), plan.service, serviceLabel, (service) => choose({ service }))}
-                {group("Tawaran", offers, plan.offer, (o) => offerLabel[o], (offer) => choose({ offer }))}
-                {plan.offer === "combo" && <p className="mt-3 text-sm">Harga combo memerlukan sekurang-kurangnya 2 produk (baru + baru, atau sedia ada + baru).</p>}
-                {plan.offer === "tradein" && <p className="mt-3 text-sm">50% untuk bulan 1 hingga 12 dengan trade-in. Syarat disahkan oleh sales manager.</p>}
+                {group(t("Tempoh kontrak"), terms(p.plans, plan.service), plan.term, (n) => t("{n} tahun", { n }), (term) => choose({ term }))}
+                {group(t("Jenis servis"), p.plans.filter((s) => terms(p.plans, s.service).length).map((s) => s.service), plan.service, serviceLabel, (service) => choose({ service }))}
+                {group(t("Tawaran"), offers, plan.offer, (o) => t(offerLabel[o]), (offer) => choose({ offer }))}
+                {plan.offer === "combo" && <p className="mt-3 text-sm">{t("Harga combo memerlukan sekurang-kurangnya 2 produk (baru + baru, atau sedia ada + baru).")}</p>}
+                {plan.offer === "tradein" && <p className="mt-3 text-sm">{t("50% untuk bulan 1 hingga 12 dengan trade-in. Syarat disahkan oleh sales manager.")}</p>}
               </>
             ) : (
-              <p className="font-semibold">Tiada plan sewa dipaparkan untuk model ini.</p>
+              <p className="font-semibold">{t("Tiada plan sewa dipaparkan untuk model ini.")}</p>
             )}
             {hasCash(p) && (
               <div className="mt-6 border-t border-line pt-4">
-                <p className="text-sm text-graphite">{price?.label ?? "Harga cash"}</p>
-                <p className="text-3xl font-extrabold">{price ? `${price.from ? "dari " : ""}${rm(price.amount)}` : "Tanya kami"}</p>
-                {p.was && <p className="text-sm text-graphite">Harga asal di lg.com: <s>{rm(p.was)}</s></p>}
+                <p className="text-sm text-graphite">{price?.label ?? t("Harga cash")}</p>
+                <p className="text-3xl font-extrabold">{price ? (price.from ? t("dari {a}", { a: rm(price.amount) }) : rm(price.amount)) : t("Tanya kami")}</p>
+                {p.was && <p className="text-sm text-graphite">{t("Harga asal di lg.com:")} <s>{rm(p.was)}</s></p>}
               </div>
             )}
             <div className="mt-6 flex flex-wrap items-center gap-5">
-              <a href={waProduct(p, segments ? plan : undefined, segments)} data-product={p.slug} target="_blank" rel="noopener" className="btn">WhatsApp to enquire</a>
-              {segments && <button className="link" onClick={() => { onAdd(p.slug, plan); setAdded(true); }}>Tambah ke combo</button>}
-              {added && <a href="#calculator" className="link text-red">Ditambah. Lihat calculator</a>}
+              <a href={waProduct(p, segments ? plan : undefined, segments)} data-product={p.slug} target="_blank" rel="noopener" className="btn">{t("WhatsApp to enquire")}</a>
+              {segments && <button className="link" onClick={() => { onAdd(p.slug, plan); setAdded(true); }}>{t("Tambah ke combo")}</button>}
+              {added && <a href="#calculator" className="link text-red">{t("Ditambah. Lihat calculator")}</a>}
             </div>
           </div>
-          {p.note && <p className="mt-3 text-sm text-graphite">{p.note}</p>}
+          {p.note && <p className="mt-3 text-sm text-graphite">{getLang() === "ms" ? p.note : t("Sila sahkan harga dengan kami sebelum membuat keputusan.")}</p>}
         </div>
       </section>
       </div>
@@ -124,17 +125,17 @@ export default function ProductDetail({ product: p, onAdd }: { product: Product;
         <section key={s.title} className="wrap grid items-center gap-8 py-16 md:grid-cols-2">
           <img src={s.image} alt={s.title} loading="lazy" className={`w-full rounded-md ${i % 2 ? "md:order-2" : ""}`} />
           <div>
-            <h2 className="text-3xl font-extrabold sm:text-4xl">{s.title}</h2>
+            <h2 className="text-3xl font-extrabold sm:text-4xl">{t(s.title)}</h2>
             {([["Apa fungsinya", s.what], ["Bagaimana ia berfungsi", s.how], ["Masalah yang diselesaikan", s.solves]] as const).map(([k, v]) => (
-              <div key={k} className="mt-5"><h3 className="text-base font-bold">{k}</h3><p className="mt-1 text-graphite">{v}</p></div>
+              <div key={k} className="mt-5"><h3 className="text-base font-bold">{t(k)}</h3><p className="mt-1 text-graphite">{t(v)}</p></div>
             ))}
           </div>
         </section>
       ))}
 
       <section className="wrap py-16">
-        <h2 className="h2">Spesifikasi</h2>
-        {p.specs.length === 0 && <p className="mt-4 max-w-xl">Jadual spesifikasi untuk model ini tiada pada halaman LG yang dijumpai.</p>}
+        <h2 className="h2">{t("Spesifikasi")}</h2>
+        {p.specs.length === 0 && <p className="mt-4 max-w-xl">{t("Jadual spesifikasi untuk model ini tiada pada halaman LG yang dijumpai.")}</p>}
         <div className="mt-8 max-w-3xl">
           {p.specs.map((g, i) => (
             <details key={g[0] as string} open={i === 0} className="border-b border-line">
@@ -147,7 +148,7 @@ export default function ProductDetail({ product: p, onAdd }: { product: Product;
             </details>
           ))}
         </div>
-        <a href={p.url} target="_blank" rel="noopener" className="link mt-6 inline-block">Halaman produk rasmi LG Malaysia</a>
+        <a href={p.url} target="_blank" rel="noopener" className="link mt-6 inline-block">{t("Halaman produk rasmi LG Malaysia")}</a>
       </section>
     </>
   );
