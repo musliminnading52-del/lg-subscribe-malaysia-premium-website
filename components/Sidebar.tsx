@@ -88,7 +88,7 @@ export default function Sidebar(props: Props) {
         )}
       </dialog>
 
-      <div className="fixed inset-x-0 bottom-0 z-30 flex items-center gap-1 border-t border-line bg-white px-3 pt-2 pb-[calc(.5rem+env(safe-area-inset-bottom))] lg:hidden">
+      <div className="thumbbar fixed inset-x-0 bottom-0 z-30 flex items-center gap-1 border-t border-line bg-white px-3 pt-2 pb-[calc(.5rem+env(safe-area-inset-bottom))] lg:hidden">
         {product ? (
           <p className="min-w-0 flex-1 px-1 leading-tight">
             {rent && <><b className="text-xl">{rm(rent.segments[0].amount)}</b><span className="text-xs"> {t("/ bulan")}</span></>}

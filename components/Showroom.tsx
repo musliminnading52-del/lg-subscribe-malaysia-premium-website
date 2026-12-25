@@ -130,7 +130,7 @@ export function Rooms({ onAdd }: { onAdd: (items: { slug: string; plan: Plan }[]
           </a>
         </div>
       ))}
-      <div className={`sticky bottom-[4.5rem] z-20 px-3 pb-3 transition-[opacity,translate] duration-300 lg:bottom-4 ${reached < 0 ? "invisible translate-y-6 opacity-0" : ""}`}>
+      <div className={`total sticky bottom-[4.5rem] z-20 px-3 pb-3 transition-[opacity,translate] duration-300 lg:bottom-4 ${reached < 0 ? "invisible translate-y-6 opacity-0" : ""}`}>
         <div className="mx-auto flex max-w-2xl flex-wrap items-center justify-between gap-x-5 gap-y-2 rounded-2xl bg-ink px-5 py-3 text-white shadow-2xl">
           <p>
             <span className="block text-xs text-white/70">{t("{n} produk, harga biasa", { n: picked.length })}</span>
