@@ -1,32 +1,28 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { Fragment, useEffect, useRef, useState } from "react";
 import { AnimatePresence, MotionConfig, motion } from "motion/react";
 import Lenis from "lenis";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { CATEGORIES, LG_URL, MAPS_URL, bySlug, waGeneral, best } from "@/lib/catalog";
 import type { Plan } from "@/lib/pricing";
-import { Hello, Hero, Intro, Picks, Services } from "./Home";
-import { ICONS } from "./Categories";
+import { CategoryGrid, Hero, Rooms } from "./Showroom";
 import { Benefits, Faq, HowItWorks } from "./Info";
 import Catalogue from "./Catalogue";
 import ProductDetail from "./ProductDetail";
 import Exploded from "./Exploded";
 import Reviews from "./Reviews";
 import Delivery, { type Order } from "./Delivery";
-import Manager, { Chat } from "./Manager";
+import Manager from "./Manager";
+import Sidebar from "./Sidebar";
 import { LANGS, setLang, t, type Lang } from "@/lib/i18n";
-import { Fragment } from "react";
 import Calculator, { type Item } from "./Calculator";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const NAV = [["home", "Home"], ["products", "All products"], ...CATEGORIES, ["calculator", "Combo calculator"]] as const;
-
 export default function Site() {
   const [route, setRoute] = useState("home");
-  const [menu, setMenu] = useState(false);
   const [cart, setCart] = useState<Item[]>([]);
   const [order, setOrder] = useState<Order | null>(null);
   const [lang, choose] = useState<Lang>("ms");
@@ -57,7 +53,7 @@ export default function Site() {
   }, []);
 
   useEffect(() => {
-    const read = () => { setRoute(location.hash.slice(1) || "home"); setMenu(false); };
+    const read = () => setRoute(location.hash.slice(1) || "home");
     read();
     addEventListener("hashchange", read);
     try {
@@ -90,10 +86,14 @@ export default function Site() {
       : [...cart, { slug, plan: plan ?? best(bySlug(slug)!)!.plan, qty: 1 }]);
   };
 
+  // The showroom adds several products at once; ones already in the combo are left as they are.
+  const addAll = (items: { slug: string; plan: Plan }[]) =>
+    update([...cart, ...items.filter((i) => !cart.some((c) => c.slug === i.slug)).map((i) => ({ ...i, qty: 1 }))]);
+
   const product = route.startsWith("p-") ? bySlug(route.slice(2)) : undefined;
   // "Home" follows lg.com/my/lg-subscribe; the catalogue is its own page, like LG's "all" listing.
-  const listing = route === "air" || ICONS.some((c) => c.route === route);
-  const view = product ? product.slug : listing ? "products" : "home";
+  const listing = route === "products" || route === "air" || CATEGORIES.some((c) => c.id === route);
+  const view = product ? product.slug : listing ? route : "home";
 
   // Section links scroll; product links open at the top.
   const go = () => {
@@ -116,32 +116,8 @@ export default function Site() {
   return (
     <MotionConfig reducedMotion="user">
       <Fragment key={lang}>
-      {/* Logo at the top left, a floating pill at the top right, and a full-screen menu. */}
-      <header>
-        <a href="#home" className="fixed left-3 top-[calc(.75rem+env(safe-area-inset-top))] z-50 rounded-2xl bg-white px-3 py-2 leading-none shadow-lg md:left-6">
-          <img src="img/logo.png" alt="LG Subscribe" width={541} height={109} className="h-6 w-auto" />
-          <span className="mt-1 block text-[10px] font-semibold text-graphite max-sm:sr-only">Ahmad Hanafi, LG Senior Manager</span>
-        </a>
-        <div className="fixed right-3 top-[calc(.75rem+env(safe-area-inset-top))] z-50 flex items-center gap-2 rounded-full bg-white p-1.5 pl-4 text-ink shadow-lg md:right-6">
-          <button className="cursor-pointer text-sm font-extrabold uppercase" aria-expanded={menu} onClick={() => setMenu(!menu)}>{t(menu ? "Tutup" : "Menu")}</button>
-          <select value={lang} onChange={(e) => switchLang(e.target.value as Lang)} aria-label={t("Bahasa")} className="h-10 cursor-pointer rounded-full bg-mist px-2 text-sm font-semibold">
-            {LANGS.map(([id, label]) => <option key={id} value={id}>{label}</option>)}
-          </select>
-          <a href={waGeneral()} target="_blank" rel="noopener" aria-label="WhatsApp" className="grid size-10 place-content-center rounded-full bg-[#25d366] text-white transition-transform hover:scale-110"><Chat /></a>
-        </div>
-        {menu && (
-          <nav aria-label="Menu utama" data-lenis-prevent className="fixed inset-0 z-40 overflow-auto bg-ink px-6 pb-28 pt-28 text-white">
-            <div className="wrap !px-0">
-              {NAV.map(([id, label]) => (
-                <a key={id} href={`#${id}`} onClick={() => setMenu(false)} aria-current={route === id ? "page" : undefined} className="menu-link block border-b border-white/15 py-3 hover:text-red-bright aria-[current=page]:text-red-bright">
-                  {t(label)}{id === "calculator" && units > 0 && ` (${units})`}
-                </a>
-              ))}
-            </div>
-          </nav>
-        )}
-      </header>
-
+      <Sidebar route={route} units={units} lang={lang} onLang={switchLang} product={product} />
+      <div className="lg:pl-64">
       <AnimatePresence mode="wait">
         <motion.main key={view} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.25 }} onAnimationComplete={(to) => { if ((to as { opacity: number }).opacity === 1) { shown.current = view; go(); } }}>
           {product ? (
@@ -151,10 +127,9 @@ export default function Site() {
           ) : (
             <>
               <Hero />
-              <Intro />
+              <Rooms onAdd={addAll} />
+              <CategoryGrid />
               <Reviews />
-              <Services />
-              <Picks />
               <Benefits />
               <Exploded teaser />
               <HowItWorks />
@@ -163,11 +138,10 @@ export default function Site() {
             </>
           )}
           <Manager />
-          <Hello href={waGeneral()} />
         </motion.main>
       </AnimatePresence>
 
-      <footer className="bg-ink pb-28 pt-16 text-sm text-white/70 md:pb-12">
+      <footer className="bg-ink pb-28 pt-16 text-sm text-white/70 lg:pb-12">
         <div className="wrap grid gap-10 md:grid-cols-[1.4fr_1fr_1fr]">
           <div>
             <p className="text-2xl font-extrabold text-white">LG Subscribe</p>
@@ -176,7 +150,7 @@ export default function Site() {
           </div>
           <div>
             <p className="mb-3 font-bold text-white">{t("Produk")}</p>
-            {CATEGORIES.map(([id, label]) => <a key={id} href={`#${id}`} className="block py-1 hover:text-white">{t(label)}</a>)}
+            {CATEGORIES.map((c) => <a key={c.id} href={`#${c.id}`} className="block py-1 hover:text-white">{t(c.label)}</a>)}
             <a href="#calculator" className="block py-1 hover:text-white">{t("Combo calculator")}</a>
           </div>
           <div>
@@ -191,9 +165,6 @@ export default function Site() {
         </div>
       </footer>
 
-      <div className="fixed inset-x-0 bottom-0 z-40 flex items-center gap-4 border-t border-line bg-white px-4 pt-3 pb-[calc(.75rem+env(safe-area-inset-bottom))] md:hidden">
-        <a href="#calculator" className="link shrink-0 text-sm">{t("Combo")}{units > 0 && ` (${units})`}</a>
-        <a href={waGeneral()} target="_blank" rel="noopener" className="btn flex-1">{t("WhatsApp now")}</a>
       </div>
       <Delivery order={order} onClose={() => setOrder(null)} />
       </Fragment>

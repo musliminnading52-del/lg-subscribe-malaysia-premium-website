@@ -2,9 +2,10 @@
 import { getLang, t } from "@/lib/i18n";
 /* eslint-disable @next/next/no-img-element */
 import { useState } from "react";
+import Gallery from "./Gallery";
+import { Benefits, Fit, Guides, Viewer3D } from "./Extras";
 import { best, cash, hasCash, categoryName, describe, offerLabel, rm, serviceLabel, size, variantLabel, variants, waProduct, type Product } from "@/lib/catalog";
 import AllPrices from "./AllPrices";
-import Photo from "./Photo";
 import { OFFERS, schedule, terms, type Plan } from "@/lib/pricing";
 import Exploded from "./Exploded";
 
@@ -20,7 +21,6 @@ export default function ProductDetail({ product: p, onAdd }: { product: Product;
   const rent = best(p);
   const price = cash(p);
   const [plan, setPlan] = useState<Plan>(() => rent?.plan ?? { service: "", term: 5, offer: "normal" });
-  const [image, setImage] = useState(0);
   const [added, setAdded] = useState(false);
   const segments = rent && (schedule(p.plans, plan) ?? rent.segments);
 
@@ -48,29 +48,16 @@ export default function ProductDetail({ product: p, onAdd }: { product: Product;
 
   return (
     <>
-      <div className="wrap pt-24"><a href={`#${p.category}`} className="link text-sm">{t("Kembali ke {name}", { name: t(categoryName(p.category)) })}</a></div>
-      <div className="glass-bg">
-      <section className="wrap grid gap-10 py-8 lg:grid-cols-[1.15fr_1fr] lg:items-start">
-        <div className="min-w-0 lg:sticky lg:top-20">
-          <div className="glass p-4">
-          <div className="stage aspect-square !rounded-xl !bg-white">
-            <Photo key={image} src={p.images[image]} alt={`${p.name}, gambar ${image + 1}`} className="size-full object-contain p-6" />
-          </div>
-          </div>
-          {p.images.length > 1 && (
-            <div className="mt-3 flex snap-x gap-3 overflow-x-auto pb-1">
-              {p.images.map((src, i) => (
-                <button key={src} onClick={() => setImage(i)} aria-pressed={i === image} aria-label={`Gambar ${i + 1}`} className="stage size-20 shrink-0 cursor-pointer snap-start border-2 border-transparent aria-pressed:border-ink">
-                  <img src={src} alt="" className="size-full object-contain p-1" />
-                </button>
-              ))}
-            </div>
-          )}
+      <div className="wrap pt-24 lg:pt-8"><a href={`#${p.category}`} className="link text-sm">{t("Kembali ke {name}", { name: t(categoryName(p.category)) })}</a></div>
+      <div className="bg-mist">
+      <section className="wrap grid gap-10 py-8 xl:grid-cols-[1.15fr_1fr] xl:items-start">
+        <div className="min-w-0 xl:sticky xl:top-6">
+          <Gallery product={p} />
         </div>
 
         <div>
           <p className="font-semibold text-red">{t(categoryName(p.category))}</p>
-          <h1 className="mt-2 text-[clamp(2rem,4vw,3.25rem)] font-extrabold">{p.name}</h1>
+          <h1 className="mt-2 text-[clamp(1.6rem,2.4vw,2.25rem)] font-bold">{p.name}</h1>
           <p className="mt-2 text-graphite">{t("Model")} {p.model}{p.colour && `, ${t("warna {c}", { c: p.colour })}`}</p>
           {size(p).length > 0 && <p className="mt-2 font-bold">{t("Saiz: {size}", { size: size(p).join(", ") })}</p>}
           {variants(p).length > 1 && (
@@ -84,7 +71,7 @@ export default function ProductDetail({ product: p, onAdd }: { product: Product;
             {p.usps.map((u) => <li key={u} className="border-t border-line py-2 font-semibold">{t(u)}</li>)}
           </ul>
 
-          <div className="glass mt-6 p-5 sm:p-7">
+          <div className="mt-6 rounded-3xl bg-white p-5 sm:p-7">
             {segments ? (
               <>
                 <p className="text-sm text-graphite">{t("Sewa bulanan")}</p>
@@ -117,6 +104,10 @@ export default function ProductDetail({ product: p, onAdd }: { product: Product;
       </section>
       </div>
 
+      <Benefits product={p} />
+      <Fit product={p} />
+      <Viewer3D product={p} />
+      <Guides product={p} />
       <AllPrices product={p} />
 
       {p.slug === "as60ghbt0-aml" && <Exploded />}

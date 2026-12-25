@@ -3,27 +3,31 @@ import { t } from "@/lib/i18n";
 /* eslint-disable @next/next/no-img-element */
 import { useEffect, useMemo, useRef, useState } from "react";
 import gsap from "gsap";
-import { best, cash, hasCash, categoryName, code, models, products, size, variantLabel, variants, rm, serviceLabel, waProduct, type Product } from "@/lib/catalog";
+import { CATEGORIES, best, cash, hasCash, categoryName, code, inCategory, models, products, size, wa, variantLabel, variants, rm, serviceLabel, waProduct, type Product } from "@/lib/catalog";
 import Photo from "./Photo";
 import type { Item } from "./Calculator";
-import { ICONS } from "./Categories";
+import { suits } from "@/lib/care";
+import { say } from "./Extras";
 
-const FILTERS = ICONS.filter((c) => c.route);
-const inCategory = (p: Product, id: string) => id === "all" || p.category === id || p.kind === id;
+const FILTERS = [{ id: "products", label: "All" }, ...CATEGORIES];
+// How to choose a size, shown at the top of the category.
+const SIZING: Record<string, string> = {
+  refrigerators: "Pilih ikut bilangan isi rumah dan ruang dapur. Semak ukuran pintu sebelum memesan.",
+  washers: "Pilih kapasiti ikut jumlah baju seminggu. Selimut tebal perlukan dram yang lebih besar.",
+  water: "Pilih model atas kaunter atau bawah sinki ikut susun atur dapur anda.",
+  "air-purifiers": "Padankan keluasan bilik dengan keluasan yang disyorkan pada setiap model.",
+  "air-conditioners": "1.0HP untuk bilik kecil, 1.5HP untuk bilik utama, 2.0HP ke atas untuk ruang tamu.",
+  tv: "Lebih jauh tempat duduk, lebih besar skrin yang selesa.",
+};
+
 // Rental price first; products LG only sells for cash go last.
 const rank = (p: Product) => best(p)?.segments[0].amount ?? 1e6 + (p.cash ?? 0);
 
 export default function Catalogue({ route, onAdd, cart }: { route: string; onAdd: (slug: string) => void; cart: Item[] }) {
-  const [category, setCategory] = useState("all");
+  const category = route; // the address is the filter, so the sidebar and the back button agree
   const [query, setQuery] = useState("");
   const [sort, setSort] = useState("featured");
   const grid = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    if (route === "products") setCategory("all");
-    else if (route === "air") setCategory("air");
-    else if (FILTERS.some((f) => f.route === route)) setCategory(route);
-  }, [route]);
 
   const shown = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -40,23 +44,31 @@ export default function Catalogue({ route, onAdd, cart }: { route: string; onAdd
     return () => mm.revert();
   }, [shown]);
 
-  return (
-    <section id="products" className="glass-bg pb-10 pt-28">
-      <div className="wrap">
-      <h1 className="h2">{t("LG Subscribe: semua produk")}</h1>
-      <p className="mt-3 text-graphite">{t("{m} model ({s} SKU) dengan harga sewa bulanan. Harga cash untuk air purifier dan water purifier sahaja.", { m: models.length, s: products.length })}</p>
 
-      <div role="group" aria-label={t("Kategori")} className="mt-8 flex gap-2 overflow-x-auto border-b border-line">
-        {FILTERS.map((f) => {
-          const id = f.id;
-          return (
-            <button key={id} onClick={() => setCategory(id)} aria-pressed={category === id} className="flex w-28 shrink-0 cursor-pointer flex-col items-center border-b-2 border-transparent px-1 py-3 text-xs font-bold leading-tight text-graphite hover:text-ink aria-pressed:border-red aria-pressed:text-ink">
-              <img src={`img/icons/${id}.svg`} alt="" width={36} height={36} className="mb-2 size-9" />
-              {t(f.label)}
-            </button>
-          );
-        })}
-      </div>
+  const total = models.filter((p) => inCategory(p, category)).length;
+  const sizes = SIZING[category];
+
+  return (
+    <section id="products" className="min-h-svh bg-mist pb-16 pt-24 lg:pt-10">
+      <div className="wrap">
+      <h1 className="h2">{category === "products" ? t("LG Subscribe: semua produk") : t(categoryName(category))}</h1>
+      {category === "products" ? <p className="mt-3 max-w-2xl text-graphite">{t("{m} model ({s} SKU) dengan harga sewa bulanan. Harga cash untuk air purifier dan water purifier sahaja.", { m: models.length, s: products.length })}</p>
+        : sizes && <p className="mt-3 max-w-2xl text-graphite">{t(sizes)}</p>}
+
+      <nav aria-label={t("Kategori")} className="mt-8 flex gap-2 overflow-x-auto pb-2" data-lenis-prevent-horizontal>
+        {FILTERS.map((f) => (
+          <a key={f.id} href={`#${f.id}`} aria-current={category === f.id ? "page" : undefined} className="flex w-24 shrink-0 flex-col items-center gap-2 rounded-2xl bg-white px-1 py-3 text-center text-xs font-semibold leading-tight aria-[current=page]:bg-ink aria-[current=page]:text-white">
+            <img src={`img/icons/${f.id === "products" ? "all" : f.id}.svg`} alt="" width={32} height={32} className="size-8 rounded-full bg-white p-0.5" />
+            {t(f.label)}
+          </a>
+        ))}
+      </nav>
+      {total === 0 ? (
+        <div className="mt-10 max-w-xl rounded-3xl bg-white p-8">
+          <p className="text-lg">{t("Harga sewa untuk kategori ini belum diterbitkan dalam senarai kami. Tanya kami untuk model dan harga terkini.")}</p>
+          <a href={wa(t("Assalammualaikum, saya ingin tanya harga LG Subscribe untuk {name}.", { name: t(categoryName(category)) }))} target="_blank" rel="noopener" className="btn mt-6">{t("Tanya harga di WhatsApp")}</a>
+        </div>
+      ) : <>
       <p className="mt-4 text-sm font-semibold" aria-live="polite">{t("{n} model dipaparkan", { n: shown.length })}</p>
       <div className="mt-3 flex flex-wrap gap-3">
         <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder={t("Cari nama atau nombor model")} aria-label={t("Cari nama atau nombor model")} className="field min-w-0 flex-1 sm:max-w-sm" />
@@ -67,7 +79,7 @@ export default function Catalogue({ route, onAdd, cart }: { route: string; onAdd
         </select>
       </div>
 
-      {shown.length === 0 && <p className="py-16 text-lg">{t("Tiada produk sepadan.")} <button className="link" onClick={() => { setQuery(""); setCategory("all"); }}>{t("Lihat semua produk")}</button></p>}
+      {shown.length === 0 && <p className="py-16 text-lg">{t("Tiada produk sepadan.")} <a href="#products" className="link" onClick={() => setQuery("")}>{t("Lihat semua produk")}</a></p>}
 
       <div ref={grid} className="mt-10 grid gap-x-6 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
         {shown.map((p) => {
@@ -75,15 +87,16 @@ export default function Catalogue({ route, onAdd, cart }: { route: string; onAdd
           const price = cash(p);
           const count = cart.find((i) => i.slug === p.slug)?.qty;
           return (
-            <article key={p.slug} className="card glass group flex flex-col p-4">
+            <article key={p.slug} className="card group flex flex-col rounded-3xl bg-white p-4">
               <a href={`#p-${p.slug}`} className="stage block aspect-square !rounded-xl !bg-white" aria-label={p.name} tabIndex={-1}>
                 <Photo src={p.images[0]} alt={p.name} className="size-full object-contain p-6 transition-transform duration-700 ease-out group-hover:scale-105" />
               </a>
               <p className="mt-5 text-sm font-semibold text-red">{t(categoryName(p.category))}</p>
-              <h3 className="mt-1 text-2xl font-extrabold">{p.name}</h3>
+              <h2 className="mt-1 text-xl font-bold leading-snug">{p.name}</h2>
               <p className="mt-1 text-sm text-graphite">{t("Model")} {variants(p).length > 1 ? code(p) : p.model}</p>
               {variants(p).length > 1 && <p className="text-sm text-graphite">{t("{n} pilihan: {list}", { n: variants(p).length, list: variants(p).map(variantLabel).join(", ") })}</p>}
               {size(p).length > 0 && <p className="mt-2 text-sm font-bold">{t("Saiz: {size}", { size: size(p).join(", ") })}</p>}
+              {suits(p)[0] && <p className="mt-2 self-start rounded-full bg-mist px-3 py-1 text-xs font-semibold">{say(suits(p)[0])}</p>}
               <ul className="mt-4 space-y-1.5 text-[15px]">
                 {p.usps.map((u) => <li key={u} className="border-b border-line pb-1.5 last:border-0">{t(u)}</li>)}
               </ul>
@@ -119,6 +132,7 @@ export default function Catalogue({ route, onAdd, cart }: { route: string; onAdd
           );
         })}
       </div>
+      </>}
       </div>
     </section>
   );

@@ -44,7 +44,7 @@ const COMPARE = [
 export function HowItWorks() {
   return (
     <>
-      <section className="wrap py-20">
+      <section id="how" className="wrap py-20">
         <h2 className="h2">{t("Cara melanggan")}</h2>
         <ol className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
           {STEPS.map(([title, text], i) => (
@@ -87,7 +87,7 @@ const FAQ = [
 
 export function Faq() {
   return (
-    <section className="wrap max-w-3xl py-20">
+    <section id="faq" className="wrap max-w-3xl py-20">
       <h2 className="h2">{t("Soalan lazim")}</h2>
       <div className="mt-8">
         {FAQ.map(([q, a]) => (
