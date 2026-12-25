@@ -1,0 +1,1450 @@
+[
+ {
+  "model": "WD516AN.ACNRLML",
+  "category": "water",
+  "page": 1,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 120,
+    "orig7": 90,
+    "outright": 4000,
+    "combo5": 110,
+    "combo7": 80,
+    "trade5": 60,
+    "trade7": 45,
+    "q88_8_5": 14,
+    "q88_12_7": 11
+   },
+   "Combine Service (6M/12M)": {
+    "orig5": 110,
+    "orig7": 80,
+    "outright": 3600,
+    "combo5": 100,
+    "combo7": 70,
+    "trade5": 55,
+    "trade7": 40,
+    "q88_8_5": 13,
+    "q88_12_7": 10
+   },
+   "Self Service (6M)": {
+    "orig5": 100,
+    "orig7": 70,
+    "outright": 3200,
+    "combo5": 90,
+    "combo7": 60,
+    "trade5": 50,
+    "trade7": 35,
+    "q88_8_5": 12,
+    "q88_12_7": 8
+   }
+  },
+  "channel": "All",
+  "variant": "Navy (6M/12M)"
+ },
+ {
+  "model": "WD516AN.AEWRLML",
+  "category": "water",
+  "page": 1,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 120,
+    "orig7": 90,
+    "outright": 4000,
+    "combo5": 110,
+    "combo7": 80,
+    "trade5": 60,
+    "trade7": 45,
+    "q88_8_5": 14,
+    "q88_12_7": 11
+   },
+   "Combine Service (6M/12M)": {
+    "orig5": 110,
+    "orig7": 80,
+    "outright": 3600,
+    "combo5": 100,
+    "combo7": 70,
+    "trade5": 55,
+    "trade7": 40,
+    "q88_8_5": 13,
+    "q88_12_7": 10
+   },
+   "Self Service (6M)": {
+    "orig5": 100,
+    "orig7": 70,
+    "outright": 3200,
+    "combo5": 90,
+    "combo7": 60,
+    "trade5": 50,
+    "trade7": 35,
+    "q88_8_5": 12,
+    "q88_12_7": 8
+   }
+  },
+  "channel": "All",
+  "variant": "White (6M/12M)"
+ },
+ {
+  "model": "WD516AN.ASLRLML",
+  "category": "water",
+  "page": 1,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 120,
+    "orig7": 90,
+    "outright": 4000,
+    "combo5": 110,
+    "combo7": 80,
+    "trade5": 60,
+    "trade7": 45,
+    "q88_8_5": 14,
+    "q88_12_7": 11
+   },
+   "Combine Service (6M/12M)": {
+    "orig5": 110,
+    "orig7": 80,
+    "outright": 3600,
+    "combo5": 100,
+    "combo7": 70,
+    "trade5": 55,
+    "trade7": 40,
+    "q88_8_5": 13,
+    "q88_12_7": 10
+   },
+   "Self Service (6M)": {
+    "orig5": 100,
+    "orig7": 70,
+    "outright": 3200,
+    "combo5": 90,
+    "combo7": 60,
+    "trade5": 50,
+    "trade7": 35,
+    "q88_8_5": 12,
+    "q88_12_7": 8
+   }
+  },
+  "channel": "All",
+  "variant": "Silver (6M/12M)"
+ },
+ {
+  "model": "WD518AN.ABGRLML",
+  "category": "water",
+  "page": 1,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 120,
+    "orig7": 90,
+    "outright": 4000,
+    "combo5": 110,
+    "combo7": 80,
+    "trade5": 60,
+    "trade7": 45,
+    "q88_8_5": 14,
+    "q88_12_7": 11
+   },
+   "Combine Service (6M/12M)": {
+    "orig5": 110,
+    "orig7": 80,
+    "outright": 3600,
+    "combo5": 100,
+    "combo7": 70,
+    "trade5": 55,
+    "trade7": 40,
+    "q88_8_5": 13,
+    "q88_12_7": 10
+   },
+   "Self Service (6M)": {
+    "orig5": 100,
+    "orig7": 70,
+    "outright": 3200,
+    "combo5": 90,
+    "combo7": 60,
+    "trade5": 50,
+    "trade7": 35,
+    "q88_8_5": 12,
+    "q88_12_7": 8
+   }
+  },
+  "channel": "All",
+  "variant": "Beige (6M/12M)"
+ },
+ {
+  "model": "WD518AN.ACMRLML",
+  "category": "water",
+  "page": 1,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 120,
+    "orig7": 90,
+    "outright": 4000,
+    "combo5": 110,
+    "combo7": 80,
+    "trade5": 60,
+    "trade7": 45,
+    "q88_8_5": 14,
+    "q88_12_7": 11
+   },
+   "Combine Service (6M/12M)": {
+    "orig5": 110,
+    "orig7": 80,
+    "outright": 3600,
+    "combo5": 100,
+    "combo7": 70,
+    "trade5": 55,
+    "trade7": 40,
+    "q88_8_5": 13,
+    "q88_12_7": 10
+   },
+   "Self Service (6M)": {
+    "orig5": 100,
+    "orig7": 70,
+    "outright": 3200,
+    "combo5": 90,
+    "combo7": 60,
+    "trade5": 50,
+    "trade7": 35,
+    "q88_8_5": 12,
+    "q88_12_7": 8
+   }
+  },
+  "channel": "All",
+  "variant": "Mint (6M/12M)"
+ },
+ {
+  "model": "WD518AN.ACGRLML",
+  "category": "water",
+  "page": 1,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 120,
+    "orig7": 90,
+    "outright": 4000,
+    "combo5": 110,
+    "combo7": 80,
+    "trade5": 60,
+    "trade7": 45,
+    "q88_8_5": 14,
+    "q88_12_7": 11
+   },
+   "Combine Service (6M/12M)": {
+    "orig5": 110,
+    "orig7": 80,
+    "outright": 3600,
+    "combo5": 100,
+    "combo7": 70,
+    "trade5": 55,
+    "trade7": 40,
+    "q88_8_5": 13,
+    "q88_12_7": 10
+   },
+   "Self Service (6M)": {
+    "orig5": 100,
+    "orig7": 70,
+    "outright": 3200,
+    "combo5": 90,
+    "combo7": 60,
+    "trade5": 50,
+    "trade7": 35,
+    "q88_8_5": 12,
+    "q88_12_7": 8
+   }
+  },
+  "channel": "All",
+  "variant": "Gray (6M/12M)"
+ },
+ {
+  "model": "WD518AN.APKRLML",
+  "category": "water",
+  "page": 1,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 120,
+    "orig7": 90,
+    "outright": 4000,
+    "combo5": 110,
+    "combo7": 80,
+    "trade5": 60,
+    "trade7": 45,
+    "q88_8_5": 14,
+    "q88_12_7": 11
+   },
+   "Combine Service (6M/12M)": {
+    "orig5": 110,
+    "orig7": 80,
+    "outright": 3600,
+    "combo5": 100,
+    "combo7": 70,
+    "trade5": 55,
+    "trade7": 40,
+    "q88_8_5": 13,
+    "q88_12_7": 10
+   },
+   "Self Service (6M)": {
+    "orig5": 100,
+    "orig7": 70,
+    "outright": 3200,
+    "combo5": 90,
+    "combo7": 60,
+    "trade5": 50,
+    "trade7": 35,
+    "q88_8_5": 12,
+    "q88_12_7": 8
+   }
+  },
+  "channel": "All",
+  "variant": "Pink (6M/12M)"
+ },
+ {
+  "model": "WD518AN.ALBRLML",
+  "category": "water",
+  "page": 1,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 120,
+    "orig7": 90,
+    "outright": 4000,
+    "combo5": 110,
+    "combo7": 80,
+    "trade5": 60,
+    "trade7": 45,
+    "q88_8_5": 14,
+    "q88_12_7": 11
+   },
+   "Combine Service (6M/12M)": {
+    "orig5": 110,
+    "orig7": 80,
+    "outright": 3600,
+    "combo5": 100,
+    "combo7": 70,
+    "trade5": 55,
+    "trade7": 40,
+    "q88_8_5": 13,
+    "q88_12_7": 10
+   },
+   "Self Service (6M)": {
+    "orig5": 100,
+    "orig7": 70,
+    "outright": 3200,
+    "combo5": 90,
+    "combo7": 60,
+    "trade5": 50,
+    "trade7": 35,
+    "q88_8_5": 12,
+    "q88_12_7": 8
+   }
+  },
+  "channel": "All",
+  "variant": "Blue (6M/12M)"
+ },
+ {
+  "model": "WU525BS.ABKRLML",
+  "category": "water",
+  "page": 1,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 160,
+    "orig7": 130,
+    "outright": 6000,
+    "combo5": 150,
+    "combo7": 120,
+    "trade5": 80,
+    "trade7": 65,
+    "q88_8_5": 19,
+    "q88_12_7": 16
+   },
+   "Combine Service (6M/12M)": {
+    "orig5": 150,
+    "orig7": 120,
+    "outright": 5600,
+    "combo5": 140,
+    "combo7": 110,
+    "trade5": 75,
+    "trade7": 60,
+    "q88_8_5": 18,
+    "q88_12_7": 14
+   },
+   "Self Service (6M)": {
+    "orig5": 140,
+    "orig7": 110,
+    "outright": 5200,
+    "combo5": 130,
+    "combo7": 100,
+    "trade5": 70,
+    "trade7": 55,
+    "q88_8_5": 17,
+    "q88_12_7": 13
+   }
+  },
+  "channel": "DST",
+  "variant": "Black (6M/12M)"
+ },
+ {
+  "model": "WU525BS.ASLRLML",
+  "category": "water",
+  "page": 1,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 160,
+    "orig7": 130,
+    "outright": 6000,
+    "combo5": 150,
+    "combo7": 120,
+    "trade5": 80,
+    "trade7": 65,
+    "q88_8_5": 19,
+    "q88_12_7": 16
+   },
+   "Combine Service (6M/12M)": {
+    "orig5": 150,
+    "orig7": 120,
+    "outright": 5600,
+    "combo5": 140,
+    "combo7": 110,
+    "trade5": 75,
+    "trade7": 60,
+    "q88_8_5": 18,
+    "q88_12_7": 14
+   },
+   "Self Service (6M)": {
+    "orig5": 140,
+    "orig7": 110,
+    "outright": 5200,
+    "combo5": 130,
+    "combo7": 100,
+    "trade5": 70,
+    "trade7": 55,
+    "q88_8_5": 17,
+    "q88_12_7": 13
+   }
+  },
+  "channel": "DST",
+  "variant": "Silver (6M/12M)"
+ },
+ {
+  "model": "AS10GDBY0.AML",
+  "category": "airpurifier",
+  "page": 2,
+  "plans": {
+   "Regular Service (12M)": {
+    "orig5": 155,
+    "orig7": 125,
+    "combo5": 145,
+    "combo7": 115,
+    "trade5": 78,
+    "trade7": 63,
+    "q88_6_5": 19,
+    "q88_8_7": 15
+   },
+   "Self Service (12M)": {
+    "orig5": 135,
+    "orig7": 105,
+    "combo5": 125,
+    "combo7": 95,
+    "trade5": 68,
+    "trade7": 53,
+    "q88_6_5": 16,
+    "q88_8_7": 13
+   },
+   "Outright (No Service)": {
+    "outright": 4600
+   }
+  },
+  "channel": "DST",
+  "variant": "Alpha (12M)"
+ },
+ {
+  "model": "AS65GDBY0.AML",
+  "category": "airpurifier",
+  "page": 2,
+  "plans": {
+   "Regular Service (12M)": {
+    "orig5": 125,
+    "orig7": 95,
+    "combo5": 115,
+    "combo7": 85,
+    "trade5": 63,
+    "trade7": 48,
+    "q88_6_5": 15,
+    "q88_8_7": 11
+   },
+   "Self Service (12M)": {
+    "orig5": 105,
+    "orig7": 75,
+    "combo5": 95,
+    "combo7": 65,
+    "trade5": 53,
+    "trade7": 38,
+    "q88_6_5": 13,
+    "q88_8_7": 9
+   },
+   "Outright (No Service)": {
+    "outright": 3550
+   }
+  },
+  "channel": "DST",
+  "variant": "Alpha (12M)"
+ },
+ {
+  "model": "AS55GGSY0.AML",
+  "category": "airpurifier",
+  "page": 2,
+  "plans": {
+   "Regular Service (12M)": {
+    "orig5": 120,
+    "orig7": 90,
+    "combo5": 110,
+    "combo7": 80,
+    "trade5": 60,
+    "trade7": 45,
+    "q88_6_5": 14,
+    "q88_8_7": 11
+   },
+   "Self Service (12M)": {
+    "orig5": 100,
+    "orig7": 70,
+    "combo5": 90,
+    "combo7": 60,
+    "trade5": 50,
+    "trade7": 35,
+    "q88_6_5": 12,
+    "q88_8_7": 8
+   },
+   "Outright (No Service)": {
+    "outright": 3300
+   }
+  },
+  "channel": "DST",
+  "variant": "(12M)"
+ },
+ {
+  "model": "AS30GGW10.AML",
+  "category": "airpurifier",
+  "page": 2,
+  "plans": {
+   "Regular Service (12M)": {
+    "orig5": 70,
+    "orig7": 50,
+    "combo5": 60,
+    "combo7": 40,
+    "trade5": 35,
+    "trade7": 25,
+    "q88_6_5": 8,
+    "q88_8_7": 6
+   },
+   "Self Service (12M)": {
+    "orig5": 60,
+    "orig7": 40,
+    "combo5": 50,
+    "combo7": 30,
+    "trade5": 30,
+    "trade7": 20,
+    "q88_6_5": 7,
+    "q88_8_7": 5
+   },
+   "Outright (No Service)": {
+    "outright": 900
+   }
+  },
+  "channel": "DST",
+  "variant": "White (12M)"
+ },
+ {
+  "model": "AS25GCBZ0.AML",
+  "category": "airpurifier",
+  "page": 2,
+  "plans": {
+   "Regular Service (12M)": {
+    "orig5": 120,
+    "orig7": 90,
+    "combo5": 110,
+    "combo7": 80,
+    "trade5": 60,
+    "trade7": 45,
+    "q88_6_5": 14,
+    "q88_8_7": 11
+   },
+   "Self Service (12M)": {
+    "orig5": 100,
+    "orig7": 70,
+    "combo5": 90,
+    "combo7": 60,
+    "trade5": 50,
+    "trade7": 35,
+    "q88_6_5": 12,
+    "q88_8_7": 8
+   },
+   "Outright (No Service)": {
+    "outright": 3200
+   }
+  },
+  "channel": "DST",
+  "variant": "Brown (12M)"
+ },
+ {
+  "model": "AS60GHBT0.AML",
+  "category": "airpurifier",
+  "page": 2,
+  "plans": {
+   "Regular Service (12M)": {
+    "orig5": 105,
+    "orig7": 75,
+    "combo5": 95,
+    "combo7": 65,
+    "trade5": 53,
+    "trade7": 38,
+    "q88_6_5": 13,
+    "q88_8_7": 9
+   },
+   "Self Service (12M)": {
+    "orig5": 85,
+    "orig7": 55,
+    "combo5": 75,
+    "combo7": 45,
+    "trade5": 43,
+    "trade7": 28,
+    "q88_6_5": 10,
+    "q88_8_7": 7
+   },
+   "Outright (No Service)": {
+    "outright": 2100
+   }
+  },
+  "channel": "All",
+  "variant": "White (12M)"
+ },
+ {
+  "model": "AS60GLSG0.AML",
+  "category": "airpurifier",
+  "page": 2,
+  "plans": {
+   "Regular Service (12M)": {
+    "orig5": 110,
+    "orig7": 80,
+    "combo5": 100,
+    "combo7": 70,
+    "trade5": 55,
+    "trade7": 40,
+    "q88_6_5": 13,
+    "q88_8_7": 10
+   },
+   "Self Service (12M)": {
+    "orig5": 90,
+    "orig7": 60,
+    "combo5": 80,
+    "combo7": 50,
+    "trade5": 45,
+    "trade7": 30,
+    "q88_6_5": 11,
+    "q88_8_7": 7
+   },
+   "Outright (No Service)": {
+    "outright": 2500
+   }
+  },
+  "channel": "DST",
+  "variant": "Beige"
+ },
+ {
+  "model": "F2515RNTKAR.AEBREML",
+  "category": "washer",
+  "page": 3,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 140,
+    "orig7": 120,
+    "combo5": 130,
+    "combo7": 110,
+    "off20_5": 120,
+    "off20_7": 100
+   },
+   "Combine Service (6M/12M)": {
+    "orig5": 130,
+    "orig7": 110,
+    "combo5": 120,
+    "combo7": 100,
+    "off20_5": 110,
+    "off20_7": 90
+   }
+  },
+  "channel": "DST",
+  "variant": "15/8kg"
+ },
+ {
+  "model": "F2515RNEG.AEGREML",
+  "category": "washer",
+  "page": 3,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 140,
+    "orig7": 120,
+    "combo5": 130,
+    "combo7": 110,
+    "off20_5": 120,
+    "off20_7": 100
+   },
+   "Combine Service (6M/12M)": {
+    "orig5": 130,
+    "orig7": 110,
+    "combo5": 120,
+    "combo7": 100,
+    "off20_5": 110,
+    "off20_7": 90
+   }
+  },
+  "channel": "CE",
+  "variant": "15/8kg"
+ },
+ {
+  "model": "FX1412S5GR.AEGREML",
+  "category": "washer",
+  "page": 3,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 110,
+    "orig7": 90,
+    "combo5": 100,
+    "combo7": 80,
+    "off20_5": 90,
+    "off14_7": 76
+   },
+   "Combine Service (6M/12M)": {
+    "orig5": 90,
+    "orig7": 70,
+    "combo5": 80,
+    "combo7": 60,
+    "off20_5": 70,
+    "off14_7": 56
+   }
+  },
+  "channel": "DST",
+  "variant": "12kg"
+ },
+ {
+  "model": "FX1411R5WR.AGWREML",
+  "category": "washer",
+  "page": 3,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 115,
+    "orig7": 95,
+    "combo5": 105,
+    "combo7": 85,
+    "q88_6_5": 14,
+    "q88_8_7": 11
+   },
+   "Combine Service (6M/12M)": {
+    "orig5": 95,
+    "orig7": 75,
+    "combo5": 85,
+    "combo7": 65,
+    "q88_6_5": 11,
+    "q88_8_7": 9
+   }
+  },
+  "channel": "DST",
+  "variant": "11kg/7kg"
+ },
+ {
+  "model": "WT1410NHB.APBRQML",
+  "category": "washer",
+  "page": 3,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 199,
+    "orig7": 179,
+    "combo5": 189,
+    "q88_6_5": 24,
+    "q88_8_7": 21
+   },
+   "Combine Service (6M/12M)": {
+    "orig5": 189,
+    "orig7": 169,
+    "combo5": 179,
+    "q88_6_5": 23,
+    "q88_8_7": 20
+   }
+  },
+  "channel": "DST",
+  "variant": "14/10kg"
+ },
+ {
+  "model": "WT1410NHEG.ABGRQML",
+  "category": "washer",
+  "page": 3,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 199,
+    "orig7": 179,
+    "combo5": 189,
+    "q88_6_5": 24,
+    "q88_8_7": 21
+   },
+   "Combine Service (6M/12M)": {
+    "orig5": 189,
+    "orig7": 169,
+    "combo5": 179,
+    "q88_6_5": 23,
+    "q88_8_7": 20
+   }
+  },
+  "channel": "CE",
+  "variant": "14/10kg"
+ },
+ {
+  "model": "WT2520NHBA.ABLREML",
+  "category": "washer",
+  "page": 3,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 280,
+    "orig7": 260,
+    "combo5": 270,
+    "q88_6_5": 34,
+    "q88_8_7": 31
+   },
+   "Combine Service (6M/12M)": {
+    "orig5": 270,
+    "orig7": 250,
+    "combo5": 260,
+    "q88_6_5": 32,
+    "q88_8_7": 30
+   }
+  },
+  "channel": "CE",
+  "variant": "25/20kg"
+ },
+ {
+  "model": "WT2520NHEGR.ABGREML",
+  "category": "washer",
+  "page": 3,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 280,
+    "orig7": 260,
+    "combo5": 270,
+    "q88_6_5": 34,
+    "q88_8_7": 31
+   },
+   "Combine Service (6M/12M)": {
+    "orig5": 270,
+    "orig7": 250,
+    "combo5": 260,
+    "q88_6_5": 32,
+    "q88_8_7": 30
+   }
+  },
+  "channel": "DST",
+  "variant": "25/20kg"
+ },
+ {
+  "model": "RX10VHP3K.AEBREML",
+  "category": "washer",
+  "page": 3,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 140,
+    "combo5": 130,
+    "q88_6_5": 17
+   },
+   "Combine Service (6M/12M)": {
+    "orig5": 130,
+    "combo5": 120,
+    "q88_6_5": 16
+   }
+  },
+  "channel": "CE",
+  "variant": "10kg"
+ },
+ {
+  "model": "RX10VHP3KR.BEBREML",
+  "category": "washer",
+  "page": 3,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 140,
+    "combo5": 130,
+    "q88_6_5": 17
+   },
+   "Combine Service (6M/12M)": {
+    "orig5": 130,
+    "combo5": 120,
+    "q88_6_5": 16
+   }
+  },
+  "channel": "DST",
+  "variant": "10kg"
+ },
+ {
+  "model": "RX10VHP3WR.BGWREML",
+  "category": "washer",
+  "page": 3,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 140,
+    "combo5": 130,
+    "q88_6_5": 17
+   },
+   "Combine Service (6M/12M)": {
+    "orig5": 130,
+    "combo5": 120,
+    "q88_6_5": 16
+   }
+  },
+  "channel": "DST",
+  "variant": "10kg"
+ },
+ {
+  "model": "PRX10VHP3KR.APTO",
+  "category": "washer",
+  "page": 3,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 146,
+    "combo5": 136,
+    "q88_6_5": 18
+   },
+   "Combine Service (6M/12M)": {
+    "orig5": 136,
+    "combo5": 126,
+    "q88_6_5": 17
+   }
+  },
+  "channel": "All",
+  "variant": ""
+ },
+ {
+  "model": "GC-G22FFQAB.AEPRLML",
+  "category": "fridge",
+  "page": 4,
+  "plans": {
+   "Regular Service (12M)": {
+    "orig5": 180,
+    "combo5": 170,
+    "q88_6_5": 22
+   },
+   "Regular Service (24M)": {
+    "orig5": 160,
+    "combo5": 150,
+    "q88_6_5": 19
+   }
+  },
+  "channel": "DST",
+  "variant": "Black"
+ },
+ {
+  "model": "GXJB18JBQRC.AEPRLMZ",
+  "category": "fridge",
+  "page": 4,
+  "plans": {
+   "Regular Service (12M)": {
+    "orig5": 140,
+    "orig7": 120,
+    "combo5": 130,
+    "combo7": 110,
+    "off14_5": 126,
+    "off14_7": 106
+   },
+   "Regular Service (24M)": {
+    "orig5": 120,
+    "orig7": 100,
+    "combo5": 110,
+    "combo7": 90,
+    "off14_5": 106,
+    "off14_7": 86
+   }
+  },
+  "channel": "DST",
+  "variant": "VN5"
+ },
+ {
+  "model": "GXJB18HBGVR.ABMRLMZ",
+  "category": "fridge",
+  "page": 4,
+  "plans": {
+   "Regular Service (12M)": {
+    "orig5": 149,
+    "orig7": 129,
+    "combo5": 139,
+    "combo7": 119,
+    "off14_5": 135,
+    "off14_7": 115
+   },
+   "Regular Service (24M)": {
+    "orig5": 129,
+    "orig7": 109,
+    "combo5": 119,
+    "combo7": 99,
+    "off14_5": 115,
+    "off14_7": 95
+   }
+  },
+  "channel": "DST",
+  "variant": "VN5 Good+"
+ },
+ {
+  "model": "GXJB18HBGVC.AQQRLMZ",
+  "category": "fridge",
+  "page": 4,
+  "plans": {
+   "Regular Service (12M)": {
+    "orig5": 149,
+    "orig7": 129,
+    "combo5": 139,
+    "combo7": 119,
+    "off14_5": 135,
+    "off14_7": 115
+   },
+   "Regular Service (24M)": {
+    "orig5": 129,
+    "orig7": 109,
+    "combo5": 119,
+    "combo7": 99,
+    "off14_5": 115,
+    "off14_7": 95
+   }
+  },
+  "channel": "CE",
+  "variant": "VN5 Good+"
+ },
+ {
+  "model": "GC-J257SQNW.AMCRLML",
+  "category": "fridge",
+  "page": 4,
+  "plans": {
+   "Regular Service (12M)": {
+    "orig5": 153,
+    "combo5": 143,
+    "q88_6_5": 18
+   },
+   "Regular Service (24M)": {
+    "orig5": 133,
+    "combo5": 123,
+    "q88_6_5": 16
+   }
+  },
+  "channel": "DST",
+  "variant": "Black"
+ },
+ {
+  "model": "GC-B257KLJR.APYRLML",
+  "category": "fridge",
+  "page": 4,
+  "plans": {
+   "Regular Service (12M)": {
+    "orig5": 125,
+    "orig7": 105,
+    "combo5": 115,
+    "combo7": 95,
+    "q88_8_5": 15,
+    "q88_12_7": 13
+   },
+   "Regular Service (24M)": {
+    "orig5": 105,
+    "orig7": 85,
+    "combo5": 95,
+    "combo7": 75,
+    "q88_8_5": 13,
+    "q88_12_7": 10
+   }
+  },
+  "channel": "DST",
+  "variant": "Silver"
+ },
+ {
+  "model": "GC-X257CQES.AMCRLML",
+  "category": "fridge",
+  "page": 4,
+  "plans": {
+   "Regular Service (12M)": {
+    "orig5": 210,
+    "combo5": 200,
+    "q88_6_5": 26
+   },
+   "Regular Service (24M)": {
+    "orig5": 190,
+    "combo5": 180,
+    "q88_6_5": 23
+   }
+  },
+  "channel": "CE",
+  "variant": "Black"
+ },
+ {
+  "model": "GC-L257KQKW.AEERLML",
+  "category": "fridge",
+  "page": 4,
+  "plans": {
+   "Regular Service (12M)": {
+    "orig5": 140,
+    "orig7": 120,
+    "combo5": 130,
+    "combo7": 110,
+    "q88_6_5": 17,
+    "q88_8_7": 15
+   },
+   "Regular Service (24M)": {
+    "orig5": 120,
+    "orig7": 100,
+    "combo5": 110,
+    "combo7": 90,
+    "q88_6_5": 15,
+    "q88_8_7": 12
+   }
+  },
+  "channel": "CE",
+  "variant": "White"
+ },
+ {
+  "model": "GN-F452PQAK.AEPRLML",
+  "category": "fridge",
+  "page": 4,
+  "plans": {
+   "Regular Service (12M)": {
+    "orig5": 100,
+    "combo5": 90,
+    "q88_6_5": 12
+   },
+   "Regular Service (24M)": {
+    "orig5": 80,
+    "combo5": 70,
+    "q88_6_5": 10
+   }
+  },
+  "channel": "DST",
+  "variant": "Black"
+ },
+ {
+  "model": "GN-B312PQJB.AEPRLML",
+  "category": "fridge",
+  "page": 4,
+  "plans": {
+   "Regular Service (12M)": {
+    "orig5": 90,
+    "combo5": 80,
+    "ohsem5": 45
+   },
+   "Regular Service (24M)": {
+    "orig5": 80,
+    "combo5": 70,
+    "ohsem5": 40
+   }
+  },
+  "channel": "DST",
+  "variant": "Black"
+ },
+ {
+  "model": "S3-Q09JAYPP.ATWGSE1",
+  "category": "aircon",
+  "page": 5,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 100,
+    "combo5": 90,
+    "early5_5": 95
+   },
+   "Regular Service (12M)": {
+    "orig5": 80,
+    "combo5": 70,
+    "early5_5": 75
+   }
+  },
+  "channel": "DST",
+  "variant": "1.0HP"
+ },
+ {
+  "model": "S3-Q12JAYPP.ATWGSE1",
+  "category": "aircon",
+  "page": 5,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 110,
+    "combo5": 100,
+    "early5_5": 105
+   },
+   "Regular Service (12M)": {
+    "orig5": 90,
+    "combo5": 80,
+    "early5_5": 85
+   }
+  },
+  "channel": "DST",
+  "variant": "1.5HP"
+ },
+ {
+  "model": "S3-Q18KAYPA.ATWGSE1",
+  "category": "aircon",
+  "page": 5,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 130,
+    "combo5": 120,
+    "early5_5": 125
+   },
+   "Regular Service (12M)": {
+    "orig5": 110,
+    "combo5": 100,
+    "early5_5": 105
+   }
+  },
+  "channel": "DST",
+  "variant": "2.0HP"
+ },
+ {
+  "model": "S3-Q24KLYPA.ATWGSE1",
+  "category": "aircon",
+  "page": 5,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 140,
+    "combo5": 130,
+    "early5_5": 135
+   },
+   "Regular Service (12M)": {
+    "orig5": 120,
+    "combo5": 110,
+    "early5_5": 115
+   }
+  },
+  "channel": "DST",
+  "variant": "2.5HP"
+ },
+ {
+  "model": "S3-Q09JAYPP.ATWGSEE",
+  "category": "aircon",
+  "page": 5,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 100,
+    "combo5": 90,
+    "early5_5": 95
+   },
+   "Regular Service (12M)": {
+    "orig5": 80,
+    "combo5": 70,
+    "early5_5": 75
+   }
+  },
+  "channel": "CE",
+  "variant": "1.0HP"
+ },
+ {
+  "model": "S3-Q12JAYPP.ATWGSEE",
+  "category": "aircon",
+  "page": 5,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 110,
+    "combo5": 100,
+    "early5_5": 105
+   },
+   "Regular Service (12M)": {
+    "orig5": 90,
+    "combo5": 80,
+    "early5_5": 85
+   }
+  },
+  "channel": "CE",
+  "variant": "1.5HP"
+ },
+ {
+  "model": "S3-Q18KAYPA.ATWGSEE",
+  "category": "aircon",
+  "page": 5,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 130,
+    "combo5": 120,
+    "early5_5": 125
+   },
+   "Regular Service (12M)": {
+    "orig5": 110,
+    "combo5": 100,
+    "early5_5": 105
+   }
+  },
+  "channel": "CE",
+  "variant": "2.0HP"
+ },
+ {
+  "model": "S3-Q24KLYPA.ATWGSEE",
+  "category": "aircon",
+  "page": 5,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 140,
+    "combo5": 130,
+    "early5_5": 135
+   },
+   "Regular Service (12M)": {
+    "orig5": 120,
+    "combo5": 110,
+    "early5_5": 115
+   }
+  },
+  "channel": "CE",
+  "variant": "2.5HP"
+ },
+ {
+  "model": "S3-Q120AGZB.ATWGSE1",
+  "category": "aircon",
+  "page": 5,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 115,
+    "combo5": 105,
+    "early5_5": 110
+   },
+   "Regular Service (12M)": {
+    "orig5": 95,
+    "combo5": 85,
+    "early5_5": 90
+   }
+  },
+  "channel": "DST",
+  "variant": "1.5HP"
+ },
+ {
+  "model": "S3-Q2412GZC.ATWFSE1",
+  "category": "aircon",
+  "page": 5,
+  "plans": {
+   "Regular Service (6M)": {
+    "orig5": 145,
+    "combo5": 135,
+    "early5_5": 140
+   },
+   "Regular Service (12M)": {
+    "orig5": 125,
+    "combo5": 115,
+    "early5_5": 120
+   }
+  },
+  "channel": "DST",
+  "variant": "2.5HP"
+ },
+ {
+  "model": "50NU865BPSA.ATS",
+  "category": "tv",
+  "page": 6,
+  "plans": {
+   "Warranty With No Service": {
+    "orig5": 60,
+    "combo5": 50,
+    "ohsem5": 30
+   }
+  },
+  "channel": "DST",
+  "variant": "50\" With"
+ },
+ {
+  "model": "55NU865BPSA.ATS",
+  "category": "tv",
+  "page": 6,
+  "plans": {
+   "Warranty With No Service": {
+    "orig5": 65,
+    "combo5": 55,
+    "ohsem5": 33
+   }
+  },
+  "channel": "DST",
+  "variant": "55\" With"
+ },
+ {
+  "model": "65NU865BPSA.ATS",
+  "category": "tv",
+  "page": 6,
+  "plans": {
+   "Warranty With No Service": {
+    "orig5": 80,
+    "combo5": 70,
+    "ohsem5": 40
+   }
+  },
+  "channel": "DST",
+  "variant": "65\" With"
+ },
+ {
+  "model": "65NU845BPSB.ATS",
+  "category": "tv",
+  "page": 6,
+  "plans": {
+   "Warranty With No Service": {
+    "orig5": 80,
+    "combo5": 70,
+    "ohsem5": 40
+   }
+  },
+  "channel": "CE",
+  "variant": "65\" With"
+ },
+ {
+  "model": "75NU845BPSB.ATS",
+  "category": "tv",
+  "page": 6,
+  "plans": {
+   "Warranty With No Service": {
+    "orig5": 110,
+    "combo5": 100,
+    "ohsem5": 55
+   }
+  },
+  "channel": "CE",
+  "variant": "75\" With"
+ },
+ {
+  "model": "55QNED87BSA.ATS",
+  "category": "tv",
+  "page": 6,
+  "plans": {
+   "Warranty With No Service": {
+    "orig5": 100,
+    "combo5": 90,
+    "ohsem5": 50
+   }
+  },
+  "channel": "DST",
+  "variant": "55\" With"
+ },
+ {
+  "model": "65QNED87BSA.ATS",
+  "category": "tv",
+  "page": 6,
+  "plans": {
+   "Warranty With No Service": {
+    "orig5": 115,
+    "combo5": 105,
+    "ohsem5": 58
+   }
+  },
+  "channel": "DST",
+  "variant": "65\" With"
+ },
+ {
+  "model": "75QNED87BSA.ATS",
+  "category": "tv",
+  "page": 6,
+  "plans": {
+   "Warranty With No Service": {
+    "orig5": 170,
+    "combo5": 160,
+    "ohsem5": 85
+   }
+  },
+  "channel": "DST",
+  "variant": "75\" With"
+ },
+ {
+  "model": "32LX6BDGA.ATSZ",
+  "category": "tv",
+  "page": 6,
+  "plans": {
+   "Regular Visit (24M)": {
+    "orig5": 129,
+    "combo5": 119,
+    "special10_5": 119
+   }
+  },
+  "channel": "DST",
+  "variant": "32\" Visit"
+ }
+]

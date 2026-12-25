@@ -1,0 +1,131 @@
+{
+ "GC-G22FFQAB.AEPRLML": {
+  "name": "508L French Door InstaView",
+  "category": "refrigerators",
+  "usps": [
+   "InstaView: ketuk 2 kali",
+   "Door Cooling+",
+   "LINEAR Cooling",
+   "UVnano water dispenser"
+  ],
+  "colour": "Essence Matte Black"
+ },
+ "GC-J257SQNW.AMCRLML": {
+  "name": "635L Side-by-Side Door-in-Door",
+  "category": "refrigerators",
+  "usps": [
+   "Door-in-Door",
+   "Door Cooling+",
+   "LINEAR Cooling",
+   "LG ThinQ"
+  ],
+  "colour": "Matte Black"
+ },
+ "WT1410NHB.APBRQML": {
+  "name": "14/10kg WashTower",
+  "category": "washers",
+  "usps": [
+   "Basuh 14kg, kering 10kg",
+   "AI DD",
+   "TurboWash 360",
+   "Dual Inverter Heat Pump"
+  ],
+  "colour": null
+ },
+ "F2515RNTKAR.AEBREML": {
+  "name": "15/8kg Front Load Washer Dryer",
+  "category": "washers",
+  "usps": [
+   "Basuh 15kg, kering 8kg",
+   "AI Direct Drive",
+   "TurboWash",
+   "Reka bentuk slim"
+  ],
+  "colour": null
+ },
+ "WD518AN.ALBRLML": {
+  "name": "PuriCare Objet Water Purifier",
+  "category": "water",
+  "usps": [
+   "Tapisan UF",
+   "Suhu air panas 85/75/40°C",
+   "Digital sterilizing care",
+   "Lebar 17cm"
+  ],
+  "colour": "Calming Cream Sky"
+ },
+ "WU525BS.ASLRLML": {
+  "name": "PuriCare ATOM-U Under-Sink Purifier",
+  "category": "water",
+  "usps": [
+   "Pasang bawah sinki",
+   "Tapisan UF",
+   "Auto-sterilize paip",
+   "LG ThinQ"
+  ],
+  "colour": "Silver"
+ },
+ "AS60GHBT0.AML": {
+  "name": "PuriCare 360° HIT Air Purifier (Pet)",
+  "category": "air",
+  "usps": [
+   "CADR 483 m³/j, sehingga 62 m²",
+   "Pet Filter gred H13",
+   "Sensor PM1.0 dan gas",
+   "Pet Mode"
+  ],
+  "colour": "White",
+  "gallery": [
+   "https://www.lg.com/content/dam/channel/wcms/my/image-update/air-purifier/as60ghbt0-/gallery/large-m01.jpg?w=800",
+   "https://www.lg.com/content/dam/channel/wcms/my/image-update/air-purifier/as60ghbt0-/gallery/large-m07.jpg?w=800",
+   "https://www.lg.com/content/dam/channel/wcms/my/image-update/air-purifier/as60ghbt0-/gallery/large-m12.jpg?w=800",
+   "https://www.lg.com/content/dam/channel/wcms/my/image-update/air-purifier/as60ghbt0-/gallery/large-m14.jpg?w=800",
+   "https://www.lg.com/content/dam/channel/wcms/my/image-update/air-purifier/aircare_jp_airpurifier_360hitpet_as607hwt0_2023_gp1/features/desktop/puricare360-hit-pet-03-1-multi-filtration-system-d.jpg",
+   "https://www.lg.com/content/dam/channel/wcms/my/image-update/air-purifier/aircare_jp_airpurifier_360hitpet_as607hwt0_2023_gp1/features/desktop/puricare360-hit-pet-06-1-2-pet-filter-d.jpg"
+  ]
+ },
+ "AS55GGSY0.AML": {
+  "name": "PuriCare 360° AeroBooster (Pet)",
+  "category": "air",
+  "usps": [
+   "Dual airflow & Clean Booster",
+   "UVnano",
+   "Sehingga 52.8 m²",
+   "Pet Mode"
+  ],
+  "colour": "Sand Beige"
+ },
+ "S3-Q12JAYPP.ATWGSE1": {
+  "name": "1.5HP Dual Inverter Air Conditioner",
+  "category": "air",
+  "usps": [
+   "1.5HP",
+   "Dual Inverter Compressor",
+   "Plasmaster Ionizer++",
+   "LG ThinQ"
+  ],
+  "colour": null
+ },
+ "55QNED87BSA.ATS": {
+  "name": "55″ QNED evo AI Mini LED 4K TV",
+  "category": "tv",
+  "usps": [
+   "Mini LED, Precision Dimming",
+   "120Hz native (VRR 144Hz)",
+   "Alpha 8 AI Processor Gen3",
+   "webOS 26"
+  ],
+  "colour": null
+ },
+ "32LX6BDGA.ATSZ": {
+  "name": "32″ StanbyME 2 Max Movable Screen",
+  "category": "tv",
+  "usps": [
+   "Skrin 4K UHD",
+   "Boleh alih, gantung, dibawa",
+   "webOS 26",
+   "Alpha 8 AI Processor Gen3"
+  ],
+  "colour": null
+ }
+}

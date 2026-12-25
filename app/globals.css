@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@import "lenis/dist/lenis.css";
+
+@theme inline {
+  --color-red: #a50034;
+  --color-red-deep: #840029;
+  --color-ink: #000000;
+  --color-graphite: #55555c;
+  --color-mist: #f3f2f4;
+  --color-line: #e3e1e6;
+  --font-sans: var(--font-albert), ui-sans-serif, system-ui, sans-serif;
+}
+
+body { background: #fff; color: var(--color-ink); -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { text-wrap: balance; letter-spacing: -0.025em; line-height: 1.02; }
+p { text-wrap: pretty; }
+:focus-visible { outline: 2px solid var(--color-red); outline-offset: 3px; }
+section[id] { scroll-margin-top: 4.5rem; }
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-[1240px] px-5 sm:px-8; }
+  /* The single button style used across the whole site. */
+  .btn { @apply inline-flex min-h-12 cursor-pointer items-center justify-center rounded-full bg-red px-7 text-[15px] font-bold text-white transition-colors hover:bg-red-deep disabled:opacity-40; }
+  .link { @apply cursor-pointer font-semibold underline decoration-1 underline-offset-4 hover:text-red; }
+  .h2 { @apply text-[clamp(2rem,4.6vw,3.6rem)] font-extrabold; }
+  .field { @apply min-h-11 rounded-lg border border-line bg-white px-3 text-[15px]; }
+  .stage { @apply relative overflow-hidden rounded-md bg-mist; }
+  .stage img { @apply mix-blend-multiply; }
+}
+
+@keyframes ring { from { transform: scale(1); opacity: .45; } to { transform: scale(1.25, 1.6); opacity: 0; } }
+
+/* Frosted glass needs colour behind it to show. */
+@layer components {
+  .glass { @apply rounded-2xl border border-white/80 bg-white/50 shadow-[0_10px_34px_rgba(60,10,35,.12)] backdrop-blur-xl; }
+  .glass-bg {
+    background:
+      radial-gradient(38rem 24rem at 8% 25%, rgb(165 0 52 / .16), transparent 70%),
+      radial-gradient(34rem 30rem at 92% 50%, rgb(80 110 160 / .18), transparent 70%),
+      radial-gradient(40rem 24rem at 45% 75%, rgb(190 140 90 / .18), transparent 70%),
+      var(--color-mist);
+    /* repeat down long lists such as the full catalogue */
+    background-size: 100% 1100px;
+  }
+}
+
+.lorry { left: calc(100% - 9rem - 4.75rem); animation: drive 2.8s cubic-bezier(.45,.05,.3,1) both; }
+.wheel { animation: spin .56s linear 5; }
+@keyframes drive { from { left: 3.5rem; } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .lorry, .wheel { animation: none; } }
