@@ -8,6 +8,18 @@ export const metadata: Metadata = {
   other: { "claude:search": "Design preview of an LG Subscribe sales website in Bahasa Malaysia and English: product catalogue, product page, layered air purifier view, combo price calculator and WhatsApp enquiry links." },
   title: "LG Subscribe Kota Bharu",
   description: "Langgan peralatan rumah LG dengan bayaran bulanan. Kira harga combo dan WhatsApp LG Senior Manager di Lotus Kota Bharu.",
+  // The picture and text shown when the link is pasted into WhatsApp, Facebook and similar.
+  metadataBase: new URL("https://lg-subscribe-kota-bharu.netlify.app"),
+  openGraph: {
+    title: "LG Subscribe Kota Bharu",
+    description: "Perkakas LG dengan bayaran bulanan. Lawati kami di Lotus Kota Bharu atau WhatsApp Ahmad Hanafi.",
+    url: "/",
+    siteName: "LG Subscribe Kota Bharu",
+    locale: "ms_MY",
+    type: "website",
+    images: [{ url: "/img/og-kedai.jpg", width: 1200, height: 630, alt: "Kedai LG Subscribe di Lotus Kota Bharu" }],
+  },
+  twitter: { card: "summary_large_image" },
 };
 export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover" };
 
