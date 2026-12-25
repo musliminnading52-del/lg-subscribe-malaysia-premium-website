@@ -160,6 +160,17 @@ for m, r in sorted(records.items()):
             notes.append(f'Laman LG ketika itu memaparkan RM{int(now)} untuk {months} bulan pertama (promosi mungkin sudah tamat).')
     out.append(product(m, *kind(r), r, plans, 'lg', notes, r))
 
+# On LG Subscribe without a published price: listed as "ask for price" so no category is empty,
+# plus the one fridge the shop has a 3D model of. No price is ever filled in for these.
+ENQUIRY_KINDS = ('soundbars', 'dehumidifiers', 'styler', 'vacuum', 'microwave')
+for m in list(skipped):
+    category, k = kind(records[m])
+    if m.startswith('PDK') or not (k in ENQUIRY_KINDS or m == 'GC-L257KQKR.AEPRLML'):
+        continue  # PDK is a dehumidifier accessory, not an appliance
+    out.append(product(m, k if k in ENQUIRY_KINDS else category, k, records[m], [], 'lg',
+                       ['Harga sewa belum diterbitkan. Tanya kami untuk harga terkini.'], None))
+    skipped.remove(m)
+
 for p in out:
     p['note'] = ' '.join(p['note']) or None
 json.dump(out, open('data/catalog.json', 'w'), separators=(',', ':'), ensure_ascii=False)

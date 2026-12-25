@@ -1,4 +1,4 @@
-"""LG's own gallery photos and videos for every model in data/catalog.json -> data/media.json + public/img/g/.
+"""LG's own gallery photos, videos and owner's manual links for every model in data/catalog.json -> data/media.json + public/img/g/.
 usage: python3 scripts/fetch_media.py      (run after build_catalog.py; pages are cached in data/pages/)"""
 import hashlib, io, json, os, re, subprocess, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
@@ -57,6 +57,17 @@ def video(vid):
         return None
     return {'id': vid, 'title': d['title'], 'by': d['author_name']} if re.search(r'\bLG\b', d['author_name']) else None
 
+def manual(p):
+    """The online owner's manual LG links from this exact model's support page."""
+    path = f'data/pages/{p["slug"]}.support.html'
+    if not os.path.exists(path):
+        open(path, 'wb').write(curl(f'{LG}/my/support/product-support/cs-{p["model"]}'))
+    text = open(path, errors='replace').read()
+    # Most models have an online manual; TVs have a PDF listed under "Owner’s Manual".
+    found = (re.search(r'(https://gscs-manual\.lge\.com/[\w/.-]+/main\.html)', text)
+             or re.search(r'Owner(?:’|\'|&#x27;)s Manual(?:(?!Software)[\s\S]){0,4000}?(https://gscs-b2c\.lge\.com/open/downloadFile\?fileId=[\w-]+)', text))
+    return found and found.group(1)
+
 os.makedirs('data/pages', exist_ok=True)
 os.makedirs('public/img/g', exist_ok=True)
 products = json.load(open('data/catalog.json'))
@@ -72,12 +83,14 @@ with ThreadPoolExecutor(8) as pool:
     ids = {s: list(dict.fromkeys(re.findall(r'youtube(?:-nocookie)?\.com/embed/([\w-]{11})', h))) for s, h in pages.items()}
     every = sorted({v for found in ids.values() for v in found})
     videos = dict(zip(every, pool.map(video, every)))
+    manuals = dict(zip((p['slug'] for p in products), pool.map(manual, products)))
 
 out = {p['slug']: {
     'gallery': [[saved[u], alt] for u, alt in photos[p['slug']] if saved[u]],
     'videos': [videos[v] for v in ids[p['slug']] if videos[v]],
+    'manual': manuals[p['slug']],
 } for p in products}
 json.dump(out, open('data/media.json', 'w'), separators=(',', ':'), ensure_ascii=False)
 print(len(urls), 'photos |', len(every), 'video ids,', sum(bool(v) for v in videos.values()), 'verified')
 print('no gallery:', [s for s, m in out.items() if not m['gallery']])
-print('no video:', len([s for s, m in out.items() if not m['videos']]))
+print('no video:', len([s for s, m in out.items() if not m['videos']]), '| manuals:', sum(bool(m['manual']) for m in out.values()), 'of', len(out))

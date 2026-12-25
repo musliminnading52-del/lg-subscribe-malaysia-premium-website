@@ -50,6 +50,11 @@ export function suits(p: Product): Phrase[] {
     const places = spec(p, /place settings/i);
     if (places) out.push(["Muat {n} set pinggan mangkuk, sesuai untuk keluarga", { n: places }]);
   }
+  if (p.kind === "dehumidifiers") out.push(["Rumah lembap, terutama musim tengkujuh"]);
+  if (p.kind === "styler") out.push(["Segarkan pakaian kerja antara basuhan"]);
+  if (p.kind === "vacuum") out.push(["Pembersihan harian tanpa wayar"]);
+  if (p.kind === "soundbars") out.push(["Bunyi lebih penuh untuk TV ruang tamu"]);
+  if (p.kind === "microwave") out.push([number(p, /(\d{2})\s*L\b/i) <= 30 ? "Ketuhar padat untuk isi rumah kecil" : "Ketuhar lebih besar untuk keluarga"]);
   if (spec(p, /child (safety )?lock/i) === "Yes") out.push(["Ada kunci keselamatan kanak-kanak"]);
   return out;
 }
@@ -102,6 +107,26 @@ export const CARE: Record<string, { use: string[]; clean: string[] }> = {
   tv: {
     use: ["Kurangkan cahaya terus pada skrin.", "Kemas kini perisian webOS apabila diminta."],
     clean: ["Matikan TV sebelum dibersihkan.", "Lap skrin perlahan dengan kain mikrofiber kering.", "Jangan sembur cecair terus pada skrin."],
+  },
+  soundbars: {
+    use: ["Letakkan di bawah atau di depan TV tanpa menghalang pembesar suara.", "Sambung dengan HDMI ARC jika TV menyokongnya."],
+    clean: ["Lap perlahan dengan kain lembut yang kering.", "Jangan sembur cecair pada pembesar suara."],
+  },
+  dehumidifiers: {
+    use: ["Tutup pintu dan tingkap semasa digunakan.", "Jarakkan dari dinding supaya udara boleh lalu."],
+    clean: ["Kosongkan tangki air apabila penuh.", "Cuci penapis udara secara berkala dan keringkan sebelum dipasang."],
+  },
+  styler: {
+    use: ["Kosongkan poket dan gantung pakaian dengan kemas.", "Isi tangki air bersih sebelum program wap."],
+    clean: ["Kosongkan tangki air buangan selepas guna.", "Bersihkan penapis lint dengan kerap."],
+  },
+  vacuum: {
+    use: ["Cas penuh sebelum kerja besar.", "Jangan sedut air atau bara."],
+    clean: ["Kosongkan bekas habuk selepas guna.", "Cuci penapis mengikut manual dan pastikan kering sebelum dipasang."],
+  },
+  microwave: {
+    use: ["Guna bekas yang selamat untuk gelombang mikro.", "Jangan masukkan logam atau kerajang."],
+    clean: ["Lap bahagian dalam dengan kain lembap selepas guna.", "Cuci pinggan putar dengan sabun lembut."],
   },
   dishwashers: {
     use: ["Buang sisa makanan sebelum disusun.", "Guna sabun khas mesin basuh pinggan sahaja."],

@@ -281,5 +281,227 @@
    "dishwashers"
   ],
   "models": []
+ },
+ {
+  "id": "lGm10wsfBoU",
+  "title": "LG ThinQ App (Android): Connecting Air Purifier",
+  "by": "LG USA",
+  "for": "use",
+  "kinds": [
+   "air-purifiers"
+  ],
+  "models": []
+ },
+ {
+  "id": "4y72ZvdWWes",
+  "title": "LG PuriCare™ Air Purifier - Smart ThinQ",
+  "by": "LG Singapore",
+  "for": "use",
+  "kinds": [
+   "air-purifiers"
+  ],
+  "models": []
+ },
+ {
+  "id": "REug5H_RfVo",
+  "title": "[LG FrontLoad Washers] Quick Start Guide",
+  "by": "LG USA Support",
+  "for": "use",
+  "kinds": [
+   "washers"
+  ],
+  "models": [
+   "F"
+  ]
+ },
+ {
+  "id": "sYFkThxzbN0",
+  "title": "LG Top Load Washer : AI DD™ Fabric Care | LG",
+  "by": "LG Malaysia",
+  "for": "use",
+  "kinds": [
+   "washers"
+  ],
+  "models": [
+   "TV"
+  ]
+ },
+ {
+  "id": "gtPygCQlEME",
+  "title": "LG Dryer Maintenance – Self-Service",
+  "by": "LG Malaysia",
+  "for": "care",
+  "kinds": [
+   "washers"
+  ],
+  "models": [
+   "RX",
+   "VD",
+   "PRX"
+  ]
+ },
+ {
+  "id": "aAKrKQ9hBBI",
+  "title": "How to Clean the Filters LG Heat Pump Dryer",
+  "by": "LG USA Support",
+  "for": "care",
+  "kinds": [
+   "washers"
+  ],
+  "models": [
+   "RX",
+   "VD",
+   "PRX"
+  ]
+ },
+ {
+  "id": "Nun3vb9NTgI",
+  "title": "LG Refrigerator : How to Clean the Inside of the Refrigerator | LG",
+  "by": "LG Global",
+  "for": "care",
+  "kinds": [
+   "refrigerators"
+  ],
+  "models": []
+ },
+ {
+  "id": "-XppyLN6hS0",
+  "title": "LG DUALCOOL Air Conditioner User Scene Video – Smart ThinQ™ - WiFi Control",
+  "by": "LG Malaysia",
+  "for": "use",
+  "kinds": [
+   "air-conditioners"
+  ],
+  "models": []
+ },
+ {
+  "id": "MryUrcfa6D8",
+  "title": "LG DUALCOOL USP – Active Energy Control",
+  "by": "LG Malaysia",
+  "for": "use",
+  "kinds": [
+   "air-conditioners"
+  ],
+  "models": []
+ },
+ {
+  "id": "RjvoUsaOhco",
+  "title": "LG TV: How to Use Hidden Tips and Tricks on the Magic Remote (webOS 22)",
+  "by": "LG Customer Support Europe Official",
+  "for": "use",
+  "kinds": [
+   "tv"
+  ],
+  "models": []
+ },
+ {
+  "id": "Cu1o9FYusTk",
+  "title": "LG Dishwasher | QuadWash™ & TrueSteam™",
+  "by": "LG Malaysia",
+  "for": "use",
+  "kinds": [
+   "dishwashers"
+  ],
+  "models": []
+ },
+ {
+  "id": "VGwf9z7AGfo",
+  "title": "LG Dishwasher   Proper Rack Loading",
+  "by": "LG USA",
+  "for": "use",
+  "kinds": [
+   "dishwashers"
+  ],
+  "models": []
+ },
+ {
+  "id": "6rxHIRBHM6w",
+  "title": "LG PuriCare™ 50-Pint Smart Dehumidifier | Setup & How to Use",
+  "by": "LG USA Support",
+  "for": "use",
+  "kinds": [
+   "dehumidifiers"
+  ],
+  "models": []
+ },
+ {
+  "id": "dI4OEKNCnyI",
+  "title": "LG PuriCare™ Dehumidifier  | Maintenance Steps for Self-Service",
+  "by": "LG Malaysia",
+  "for": "care",
+  "kinds": [
+   "dehumidifiers"
+  ],
+  "models": []
+ },
+ {
+  "id": "jC3XmzmvJak",
+  "title": "LG PuriCare™ Dehumidifier | Maintenance Steps – Regular Visits",
+  "by": "LG Malaysia",
+  "for": "service",
+  "kinds": [
+   "dehumidifiers"
+  ],
+  "models": []
+ },
+ {
+  "id": "v83VqtRpDLc",
+  "title": "LG Soundbar: How to Connect the Sound Bar to an LG TV",
+  "by": "LG Customer Support Europe Official",
+  "for": "use",
+  "kinds": [
+   "soundbars"
+  ],
+  "models": []
+ },
+ {
+  "id": "ZU3rFCwCN04",
+  "title": "[Styler] Styler use & operation",
+  "by": "LG Canada Support",
+  "for": "use",
+  "kinds": [
+   "styler"
+  ],
+  "models": []
+ },
+ {
+  "id": "l6VxC4_mhBQ",
+  "title": "LG Styler™ | Maintenance Self-Service",
+  "by": "LG Malaysia",
+  "for": "care",
+  "kinds": [
+   "styler"
+  ],
+  "models": []
+ },
+ {
+  "id": "HKvc5pTKxnA",
+  "title": "[LG Vacuums] How To Clean The Dust Bin & Filters On The A9 CordZero Vacuum",
+  "by": "LG USA Support",
+  "for": "care",
+  "kinds": [
+   "vacuum"
+  ],
+  "models": []
+ },
+ {
+  "id": "c7S2SpDeHVo",
+  "title": "LG NeoChef™ Microwave Tips -How to Use the Features and Quick Start Walkthrough",
+  "by": "LG USA",
+  "for": "use",
+  "kinds": [
+   "microwave"
+  ],
+  "models": []
+ },
+ {
+  "id": "DOoa9ApoKXM",
+  "title": "LG NeoChef Microwave - Easy to Clean",
+  "by": "LG Nigeria",
+  "for": "care",
+  "kinds": [
+   "microwave"
+  ],
+  "models": []
  }
 ]

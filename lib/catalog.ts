@@ -21,12 +21,14 @@ export type Product = {
   plans: Service[];
 };
 
-const galleries = media as unknown as Record<string, { gallery: [string, string][]; videos: { id: string; title: string; by: string }[] }>;
+const galleries = media as unknown as Record<string, { gallery: [string, string][]; videos: { id: string; title: string; by: string }[]; manual: string | null }>;
 /** LG's own gallery replaces the single listing photo wherever LG publishes one. */
 export const products = (data as unknown as Product[]).map((p) => {
   const photos = galleries[p.slug]?.gallery.map(([src]) => src);
   return photos?.length ? { ...p, images: photos } : p;
 });
+/** The owner's manual LG links for this exact model, where there is one. */
+export const manualUrl = (p: Product) => galleries[p.slug]?.manual;
 export const pageVideos = (p: Product) => galleries[p.slug]?.videos ?? [];
 export const bySlug = (slug: string) => products.find((p) => p.slug === slug);
 
