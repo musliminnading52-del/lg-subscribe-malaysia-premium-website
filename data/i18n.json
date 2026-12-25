@@ -1392,5 +1392,620 @@
 "Store and product photos",
 "门店与产品图片",
 "கடை மற்றும் பொருள் படங்கள்"
+],
+"Harga sewa untuk kategori ini belum diterbitkan dalam senarai kami. Tanya kami untuk model dan harga terkini.": [
+"We have no published rental price for this category yet. Ask us for current models and prices.",
+"本类别暂无公布的租赁价格。请向我们查询最新型号和价格。",
+"இந்த வகைக்கு வாடகை விலை இன்னும் வெளியிடப்படவில்லை. தற்போதைய மாடல்கள் மற்றும் விலைகளுக்கு எங்களிடம் கேளுங்கள்."
+],
+"Tanya harga di WhatsApp": [
+"Ask for price on WhatsApp",
+"通过 WhatsApp 询价",
+"WhatsApp இல் விலை கேளுங்கள்"
+],
+"Pilih ikut bilangan isi rumah dan ruang dapur. Semak ukuran pintu sebelum memesan.": [
+"Choose by household size and kitchen space. Check your doorway measurements before ordering.",
+"按家庭人数和厨房空间选择。订购前请量好门口尺寸。",
+"குடும்ப அளவு மற்றும் சமையலறை இடத்தைப் பொறுத்துத் தேர்வு செய்யுங்கள். ஆர்டர் செய்யும் முன் கதவின் அளவைச் சரிபார்க்கவும்."
+],
+"Pilih kapasiti ikut jumlah baju seminggu. Selimut tebal perlukan dram yang lebih besar.": [
+"Choose capacity by your weekly laundry. Thick blankets need a bigger drum.",
+"按每周衣物量选择容量。厚被子需要更大的滚筒。",
+"வாராந்திரத் துணி அளவைப் பொறுத்து கொள்ளளவைத் தேர்வு செய்யுங்கள். தடித்த போர்வைகளுக்குப் பெரிய டிரம் தேவை."
+],
+"Pilih model atas kaunter atau bawah sinki ikut susun atur dapur anda.": [
+"Choose a countertop or under-sink model to suit your kitchen layout.",
+"按厨房布局选择台面式或水槽下安装式。",
+"உங்கள் சமையலறை அமைப்புக்கு ஏற்ப மேசைமேல் அல்லது சிங்க் அடியில் பொருத்தும் மாடலைத் தேர்வு செய்யுங்கள்."
+],
+"Padankan keluasan bilik dengan keluasan yang disyorkan pada setiap model.": [
+"Match your room size to each model's recommended area.",
+"请按房间面积对照各型号的建议适用面积。",
+"உங்கள் அறை அளவை ஒவ்வொரு மாடலின் பரிந்துரைக்கப்பட்ட பரப்புடன் பொருத்துங்கள்."
+],
+"1.0HP untuk bilik kecil, 1.5HP untuk bilik utama, 2.0HP ke atas untuk ruang tamu.": [
+"1.0HP for small rooms, 1.5HP for master bedrooms, 2.0HP and above for living rooms.",
+"1.0HP 适合小房间，1.5HP 适合主卧，2.0HP 以上适合客厅。",
+"சிறிய அறைக்கு 1.0HP, பிரதான படுக்கையறைக்கு 1.5HP, வரவேற்பறைக்கு 2.0HP அல்லது அதற்கு மேல்."
+],
+"Lebih jauh tempat duduk, lebih besar skrin yang selesa.": [
+"The further you sit, the bigger the screen you can comfortably enjoy.",
+"座位越远，适合的屏幕越大。",
+"அமரும் தூரம் அதிகமானால், பெரிய திரை வசதியாக இருக்கும்."
+],
+"Sesuai untuk siapa?": [
+"Who is it for?",
+"适合谁？",
+"யாருக்கு ஏற்றது?"
+],
+"Panduan umum berdasarkan saiz dan ciri model. Tanya kami jika rumah anda berbeza.": [
+"General guidance based on the model's size and features. Ask us if your home is different.",
+"根据型号尺寸和功能的一般建议。如您家情况不同，请咨询我们。",
+"மாடலின் அளவு மற்றும் அம்சங்களின் அடிப்படையிலான பொதுவான வழிகாட்டல். உங்கள் வீடு வேறுபட்டால் எங்களிடம் கேளுங்கள்."
+],
+"Apa anda dapat dengan langganan": [
+"What your subscription gives you",
+"订阅带给您什么",
+"சந்தாவில் உங்களுக்குக் கிடைப்பவை"
+],
+"Main video": [
+"Play video",
+"播放视频",
+"வீடியோவை இயக்கு"
+],
+"Video dan panduan penjagaan": [
+"Videos and care guide",
+"视频与保养指南",
+"வீடியோக்களும் பராமரிப்பு வழிகாட்டியும்"
+],
+"Jenis panduan": [
+"Guide type",
+"指南类型",
+"வழிகாட்டி வகை"
+],
+"Pilihan servis untuk model ini": [
+"Service options for this model",
+"本型号的服务选项",
+"இந்த மாடலுக்கான சேவைத் தேர்வுகள்"
+],
+"Assalammualaikum, saya ada soalan servis untuk {name} ({model}).": [
+"Hello, I have a service question about {name} ({model}).",
+"您好，我想咨询 {name}（{model}）的服务问题。",
+"வணக்கம், {name} ({model}) பற்றிய சேவைக் கேள்வி உள்ளது."
+],
+"Tanya servis di WhatsApp": [
+"Ask about service on WhatsApp",
+"通过 WhatsApp 咨询服务",
+"WhatsApp இல் சேவை பற்றிக் கேளுங்கள்"
+],
+"Belum ada video rasmi LG untuk bahagian ini.": [
+"There is no official LG video for this section yet.",
+"此部分暂无 LG 官方视频。",
+"இந்தப் பகுதிக்கு இன்னும் அதிகாரப்பூர்வ LG வீடியோ இல்லை."
+],
+"Panduan ringkas sahaja. Manual pemilik untuk model anda sentiasa diutamakan.": [
+"A short guide only. Your model's owner's manual always comes first.",
+"仅为简要指南，请以您型号的用户手册为准。",
+"இது சுருக்கமான வழிகாட்டி மட்டுமே. உங்கள் மாடலின் பயனர் கையேடே முதன்மையானது."
+],
+"Manual, warranty dan sokongan di LG Malaysia": [
+"Manuals, warranty and support at LG Malaysia",
+"LG 马来西亚的手册、保修与支持",
+"LG மலேசியாவில் கையேடுகள், உத்தரவாதம் மற்றும் ஆதரவு"
+],
+"Pusingkan dalam 3D": [
+"Turn it in 3D",
+"3D 旋转查看",
+"3D இல் சுழற்றிப் பாருங்கள்"
+],
+"Buka model 3D": [
+"Open the 3D model",
+"打开 3D 模型",
+"3D மாதிரியைத் திற"
+],
+"Model ilustrasi yang dibina kedai ini berdasarkan foto produk LG. Bukan fail CAD rasmi; warna, ukuran dan butiran mungkin berbeza. Pada telefon yang menyokong AR, anda boleh letakkannya di rumah.": [
+"An illustrative model built by this shop from LG's product photos. It is not an official CAD file, so colour, size and details may differ. On phones that support AR you can place it in your home.",
+"本店根据 LG 产品照片制作的示意模型，并非官方 CAD 文件，颜色、尺寸和细节可能有差异。支持 AR 的手机可将其放到您家中查看。",
+"LG தயாரிப்புப் படங்களை வைத்து இந்தக் கடை உருவாக்கிய விளக்க மாதிரி. இது அதிகாரப்பூர்வ CAD கோப்பு அல்ல; நிறம், அளவு, விவரங்கள் வேறுபடலாம். AR ஆதரிக்கும் தொலைபேசிகளில் உங்கள் வீட்டில் வைத்துப் பார்க்கலாம்."
+],
+"Dari halaman model ini": [
+"From this model's page",
+"来自本型号页面",
+"இந்த மாடலின் பக்கத்திலிருந்து"
+],
+"Panduan LG untuk jenis produk ini": [
+"LG guide for this type of product",
+"LG 同类产品指南",
+"இவ்வகைத் தயாரிப்புக்கான LG வழிகாட்டி"
+],
+"Cara guna": [
+"How to use",
+"使用方法",
+"பயன்படுத்தும் முறை"
+],
+"Pembersihan": [
+"Cleaning",
+"清洁",
+"சுத்தம் செய்தல்"
+],
+"Servis": [
+"Service",
+"服务",
+"சேவை"
+],
+"gambar {i} daripada {n}": [
+"image {i} of {n}",
+"第 {i} 张，共 {n} 张",
+"படம் {i} / {n}"
+],
+"LG belum menerbitkan gambar untuk model ini. Kami boleh kongsikan gambar unit di kedai.": [
+"LG has not published a photo of this model. We can share photos of the unit in our store.",
+"LG 尚未公布此型号的图片。我们可以分享店内实机照片。",
+"இந்த மாடலுக்கு LG இன்னும் படம் வெளியிடவில்லை. கடையில் உள்ள அலகின் படங்களைப் பகிர முடியும்."
+],
+"Galeri gambar": [
+"Photo gallery",
+"图片库",
+"படத் தொகுப்பு"
+],
+"Besarkan": [
+"Enlarge",
+"放大",
+"பெரிதாக்கு"
+],
+"Kecilkan": [
+"Zoom out",
+"缩小",
+"சிறிதாக்கு"
+],
+"Zum": [
+"Zoom",
+"缩放",
+"பெரிதுபடுத்து"
+],
+"Masuk showroom": [
+"Enter the showroom",
+"进入展厅",
+"காட்சியகத்துக்குள் செல்லுங்கள்"
+],
+"{r} daripada {total} ulasan Google": [
+"{r} from {total} Google reviews",
+"{total} 条 Google 评价，评分 {r}",
+"{total} Google மதிப்புரைகளில் {r}"
+],
+"Satu rumah, satu bayaran bulanan": [
+"One home, one monthly payment",
+"一个家，一笔月费",
+"ஒரு வீடு, ஒரு மாதக் கட்டணம்"
+],
+"Berjalan dari bilik ke bilik. Jumlah di bawah bertambah mengikut harga biasa setiap produk, tanpa promosi.": [
+"Walk from room to room. The total below adds up each product's regular price, without promotions.",
+"逐个房间浏览。下方总额按各产品的常规价累加，不含促销。",
+"அறை அறையாகப் பாருங்கள். கீழுள்ள மொத்தம் ஒவ்வொரு பொருளின் வழக்கமான விலையைக் கூட்டுகிறது, சலுகைகள் இன்றி."
+],
+"Assalammualaikum, saya berminat dengan produk ini untuk {room}:": [
+"Hello, I am interested in these products for the {room}:",
+"您好，我对这些用于{room}的产品感兴趣：",
+"வணக்கம், {room} க்கான இந்தப் பொருட்களில் ஆர்வமாக உள்ளேன்:"
+],
+"WhatsApp tentang {room}": [
+"WhatsApp about the {room}",
+"WhatsApp 咨询{room}",
+"{room} பற்றி WhatsApp"
+],
+"{n} produk, harga biasa": [
+"{n} products, regular price",
+"{n} 件产品，常规价",
+"{n} பொருட்கள், வழக்கமான விலை"
+],
+"Masukkan ke combo": [
+"Add to combo",
+"加入套餐",
+"காம்போவில் சேர்"
+],
+"Semua kategori": [
+"All categories",
+"全部类别",
+"அனைத்து வகைகள்"
+],
+"{n} model": [
+"{n} models",
+"{n} 款",
+"{n} மாடல்கள்"
+],
+"Dapur": [
+"Kitchen",
+"厨房",
+"சமையலறை"
+],
+"Makanan segar, air minuman terus dari paip, pinggan dibasuh sendiri.": [
+"Fresh food, drinking water straight from the line, dishes that wash themselves.",
+"食物保鲜、即开即饮、碗碟自动清洗。",
+"புதிய உணவு, நேரடிக் குடிநீர், தானாகக் கழுவப்படும் பாத்திரங்கள்."
+],
+"Ruang dobi": [
+"Laundry",
+"洗衣房",
+"துணி துவைக்கும் இடம்"
+],
+"Basuh dan kering dalam satu menara, walaupun musim tengkujuh.": [
+"Wash and dry in one tower, even in monsoon season.",
+"一座洗烘塔，雨季也不怕。",
+"மழைக்காலத்திலும் ஒரே கோபுரத்தில் துவைத்து உலர்த்தலாம்."
+],
+"Ruang tamu": [
+"Living room",
+"客厅",
+"வரவேற்பறை"
+],
+"Skrin besar untuk seisi keluarga, udara yang ditapis untuk dihirup.": [
+"A big screen for the whole family and filtered air to breathe.",
+"全家共享大屏幕，呼吸过滤后的空气。",
+"குடும்பத்துக்குப் பெரிய திரை, சுவாசிக்க வடிகட்டிய காற்று."
+],
+"Bilik tidur": [
+"Bedroom",
+"卧室",
+"படுக்கையறை"
+],
+"Tidur sejuk dengan pemampat inverter yang senyap.": [
+"Sleep cool with a quiet inverter compressor.",
+"静音变频压缩机，清凉好眠。",
+"அமைதியான இன்வெர்ட்டர் கம்ப்ரசருடன் குளிர்ச்சியான உறக்கம்."
+],
+"Tanya": [
+"Ask",
+"询价",
+"கேளுங்கள்"
+],
+"Showroom kami": [
+"Our showroom",
+"我们的展厅",
+"எங்கள் காட்சியகம்"
+],
+"Sesuai untuk yang beli barang dapur secara pukal": [
+"Good for bulk grocery shoppers",
+"适合大量采购食材的家庭",
+"மொத்தமாகச் சமையல் பொருள் வாங்குவோருக்கு ஏற்றது"
+],
+"Kering baju tanpa bergantung pada cuaca": [
+"Dry clothes whatever the weather",
+"晾衣不再看天气",
+"வானிலையைப் பொருட்படுத்தாமல் துணி உலர்த்தலாம்"
+],
+"Rumah yang kurang ruang jemur": [
+"Homes short on drying space",
+"晾晒空间不足的家庭",
+"உலர்த்த இடம் குறைவான வீடுகள்"
+],
+"Jimat ruang lantai, pengering di atas": [
+"Saves floor space with the dryer on top",
+"烘干机叠放在上，节省地面空间",
+"உலர்த்தி மேலே இருப்பதால் தரை இடம் மிச்சம்"
+],
+"Bilik sehingga kira-kira {a} m²": [
+"Rooms up to about {a} m²",
+"约 {a} 平方米以内的房间",
+"சுமார் {a} m² வரையிலான அறைகள்"
+],
+"Rumah ada kucing atau anjing": [
+"Homes with cats or dogs",
+"有猫狗的家庭",
+"பூனை அல்லது நாய் உள்ள வீடுகள்"
+],
+"Pasang bawah sinki, kaunter kekal lapang": [
+"Installs under the sink, keeping the counter clear",
+"安装在水槽下，台面保持整洁",
+"சிங்க் அடியில் பொருத்தப்படும், மேசை காலியாக இருக்கும்"
+],
+"Dapur dengan ruang kaunter yang kecil": [
+"Kitchens with little counter space",
+"台面空间较小的厨房",
+"மேசை இடம் குறைவான சமையலறைகள்"
+],
+"Air panas dan sejuk tanpa perlu masak air": [
+"Hot and cold water without boiling a kettle",
+"无需烧水即有冷热水",
+"தண்ணீர் கொதிக்க வைக்காமலே சூடான, குளிர்ந்த நீர்"
+],
+"Skrin yang dibawa dari bilik ke dapur": [
+"A screen you can move from room to kitchen",
+"可从房间推到厨房的屏幕",
+"அறையிலிருந்து சமையலறைக்கு நகர்த்தக்கூடிய திரை"
+],
+"Jarak tontonan kira-kira {a} hingga {b} m": [
+"Viewing distance about {a} to {b} m",
+"建议观看距离约 {a} 至 {b} 米",
+"பார்க்கும் தூரம் சுமார் {a} முதல் {b} மீ"
+],
+"Muat {n} set pinggan mangkuk, sesuai untuk keluarga": [
+"Holds {n} place settings, suited to families",
+"可容纳 {n} 套餐具，适合家庭",
+"{n} செட் பாத்திரங்கள் கொள்ளும், குடும்பங்களுக்கு ஏற்றது"
+],
+"Ada kunci keselamatan kanak-kanak": [
+"Has a child safety lock",
+"配备儿童安全锁",
+"குழந்தைப் பாதுகாப்புப் பூட்டு உள்ளது"
+],
+"Pilihan servis juruteknik, sela {m} bulan": [
+"Technician service options every {m} months",
+"技术员服务可选每 {m} 个月一次",
+"{m} மாத இடைவெளியில் தொழில்நுட்பச் சேவைத் தேர்வுகள்"
+],
+"Pilihan self-service, jaga sendiri ikut jadual": [
+"Self-service option: maintain it yourself on schedule",
+"可选自助保养，按时间表自行维护",
+"சுய சேவைத் தேர்வு: அட்டவணைப்படி நீங்களே பராமரிக்கலாம்"
+],
+"Harga combo jimat {a} sebulan bila langgan 2 produk atau lebih": [
+"Combo price saves {a} a month when you subscribe to 2 or more",
+"订阅 2 件或以上，套餐价每月省 {a}",
+"2 அல்லது அதற்கு மேல் சந்தா செய்தால் காம்போ விலையில் மாதம் {a} சேமிப்பு"
+],
+"Harga promosi tersedia sekarang": [
+"Promotional price available now",
+"现有促销价",
+"இப்போது சலுகை விலை உள்ளது"
+],
+"Trade-in: separuh harga untuk bulan 1 hingga 12": [
+"Trade-in: half price for months 1 to 12",
+"以旧换新：第 1 至 12 个月半价",
+"டிரேட்-இன்: 1 முதல் 12 ஆம் மாதம் வரை பாதி விலை"
+],
+"Kawal dari telefon dengan LG ThinQ": [
+"Control it from your phone with LG ThinQ",
+"用 LG ThinQ 手机控制",
+"LG ThinQ மூலம் தொலைபேசியில் இருந்து கட்டுப்படுத்தலாம்"
+],
+"Keluarga besar, 5 orang ke atas": [
+"Large families of 5 or more",
+"5 人或以上的大家庭",
+"5 அல்லது அதற்கு மேற்பட்டோர் உள்ள பெரிய குடும்பங்கள்"
+],
+"Keluarga besar, termasuk toto dan selimut tebal": [
+"Large families, including thick mats and blankets",
+"大家庭，可洗厚垫和厚被",
+"பெரிய குடும்பங்கள், தடித்த மெத்தை விரிப்பு மற்றும் போர்வைகள் உட்பட"
+],
+"Bilik tidur kecil, kira-kira 9 hingga 14 m²": [
+"Small bedrooms, about 9 to 14 m²",
+"小卧室，约 9 至 14 平方米",
+"சிறிய படுக்கையறை, சுமார் 9 முதல் 14 m²"
+],
+"Bilik tidur utama, kira-kira 14 hingga 23 m²": [
+"Master bedrooms, about 14 to 23 m²",
+"主卧，约 14 至 23 平方米",
+"பிரதான படுக்கையறை, சுமார் 14 முதல் 23 m²"
+],
+"Ruang tamu sederhana, kira-kira 23 hingga 33 m²": [
+"Medium living rooms, about 23 to 33 m²",
+"中型客厅，约 23 至 33 平方米",
+"நடுத்தர வரவேற்பறை, சுமார் 23 முதல் 33 m²"
+],
+"Ruang tamu besar, kira-kira 33 hingga 42 m²": [
+"Large living rooms, about 33 to 42 m²",
+"大客厅，约 33 至 42 平方米",
+"பெரிய வரவேற்பறை, சுமார் 33 முதல் 42 m²"
+],
+"Isi rumah 1 hingga 3 orang": [
+"Households of 1 to 3",
+"1 至 3 人家庭",
+"1 முதல் 3 பேர் கொண்ட குடும்பம்"
+],
+"Isi rumah 3 hingga 5 orang": [
+"Households of 3 to 5",
+"3 至 5 人家庭",
+"3 முதல் 5 பேர் கொண்ட குடும்பம்"
+],
+"Isi rumah 1 hingga 4 orang": [
+"Households of 1 to 4",
+"1 至 4 人家庭",
+"1 முதல் 4 பேர் கொண்ட குடும்பம்"
+],
+"Isi rumah 4 hingga 7 orang": [
+"Households of 4 to 7",
+"4 至 7 人家庭",
+"4 முதல் 7 பேர் கொண்ட குடும்பம்"
+],
+"Pilih suhu dan isipadu pada panel sebelum tekan keluarkan air.": [
+"Choose temperature and volume on the panel before dispensing.",
+"出水前先在面板上选择温度和水量。",
+"நீர் எடுக்கும் முன் பலகையில் வெப்பநிலை மற்றும் அளவைத் தேர்வு செய்யுங்கள்."
+],
+"Jika lama tidak digunakan, biarkan air mengalir seketika sebelum minum.": [
+"After a long break, let the water run briefly before drinking.",
+"长时间未使用后，饮用前请先放水片刻。",
+"நீண்ட நாள் பயன்படுத்தாவிட்டால், குடிக்கும் முன் சிறிது நேரம் நீரை ஓட விடுங்கள்."
+],
+"Lap badan dan muncung air dengan kain lembut yang lembap.": [
+"Wipe the body and water nozzle with a soft damp cloth.",
+"用湿软布擦拭机身和出水嘴。",
+"உடல் பகுதியையும் நீர்க் குழாய் முனையையும் ஈரமான மென்துணியால் துடையுங்கள்."
+],
+"Kosongkan dan basuh dulang titisan dengan kerap.": [
+"Empty and wash the drip tray often.",
+"经常清空并清洗接水盘。",
+"சொட்டுத் தட்டை அடிக்கடி காலி செய்து கழுவுங்கள்."
+],
+"Tukar penapis mengikut jadual plan anda atau lampu penunjuk.": [
+"Replace filters on your plan's schedule or when the indicator shows.",
+"按套餐时间表或指示灯更换滤芯。",
+"உங்கள் திட்ட அட்டவணை அல்லது குறிகாட்டி விளக்கின்படி வடிகட்டிகளை மாற்றுங்கள்."
+],
+"Letak di ruang terbuka, jangan halang salur masuk dan keluar udara.": [
+"Place it in the open and keep the air inlet and outlet clear.",
+"放在开阔处，勿遮挡进出风口。",
+"திறந்த இடத்தில் வைத்து, காற்று உள்ளே வரும், வெளியேறும் வழிகளை மறைக்காதீர்கள்."
+],
+"Guna mod Auto supaya kelajuan ikut kualiti udara.": [
+"Use Auto mode so the speed follows the air quality.",
+"使用自动模式，风速随空气质量调节。",
+"காற்றுத் தரத்துக்கேற்ப வேகம் மாற Auto முறையைப் பயன்படுத்துங்கள்."
+],
+"Vakum pre-filter dan bahagian luar kira-kira setiap 2 minggu.": [
+"Vacuum the pre-filter and outer surface about every 2 weeks.",
+"约每 2 周吸尘清洁初效滤网和外壳。",
+"சுமார் 2 வாரத்துக்கு ஒருமுறை முன் வடிகட்டியையும் வெளிப்புறத்தையும் வெற்றிடச் சுத்தம் செய்யுங்கள்."
+],
+"Jangan basuh penapis HEPA atau penapis bau.": [
+"Do not wash the HEPA or odour filter.",
+"请勿水洗 HEPA 或除味滤网。",
+"HEPA அல்லது துர்நாற்ற வடிகட்டியைக் கழுவாதீர்கள்."
+],
+"Selepas tukar penapis, set semula penunjuk penapis.": [
+"After changing a filter, reset the filter indicator.",
+"更换滤网后重置滤网指示灯。",
+"வடிகட்டியை மாற்றிய பின் குறிகாட்டியை மீட்டமையுங்கள்."
+],
+"Set sekitar 24°C dan tutup pintu serta tingkap untuk jimat tenaga.": [
+"Set about 24°C and close doors and windows to save energy.",
+"设定约 24°C 并关好门窗以省电。",
+"சுமார் 24°C இல் வைத்து, ஆற்றல் சேமிக்கக் கதவு ஜன்னல்களை மூடுங்கள்."
+],
+"Guna pemasa waktu tidur.": [
+"Use the timer at bedtime.",
+"睡觉时使用定时功能。",
+"உறங்கும் நேரத்தில் டைமரைப் பயன்படுத்துங்கள்."
+],
+"Cuci penapis habuk unit dalam kira-kira setiap 2 minggu dan keringkan sebelum pasang semula.": [
+"Wash the indoor unit's dust filter about every 2 weeks and dry it before refitting.",
+"约每 2 周清洗室内机防尘网，晾干后装回。",
+"உள் அலகின் தூசி வடிகட்டியை சுமார் 2 வாரத்துக்கு ஒருமுறை கழுவி, உலர்த்திய பின் பொருத்துங்கள்."
+],
+"Jangan sembur air pada unit dalam.": [
+"Do not spray water on the indoor unit.",
+"请勿向室内机喷水。",
+"உள் அலகின் மீது நீர் தெளிக்காதீர்கள்."
+],
+"Jika menitis, berbau atau kurang sejuk, tempah servis.": [
+"If it leaks, smells or cools poorly, book a service.",
+"如漏水、有异味或制冷不足，请预约服务。",
+"நீர் கசிவு, துர்நாற்றம் அல்லது குளிர்ச்சி குறைவு இருந்தால் சேவையைப் பதிவு செய்யுங்கள்."
+],
+"Asingkan baju ikut warna dan jenis fabrik.": [
+"Sort laundry by colour and fabric.",
+"按颜色和面料分类衣物。",
+"நிறம் மற்றும் துணி வகைப்படி பிரியுங்கள்."
+],
+"Guna sabun HE mengikut sukatan, jangan berlebihan.": [
+"Use the right amount of HE detergent, not too much.",
+"适量使用高效 (HE) 洗衣液，勿过量。",
+"HE சலவைத் தூளை அளவோடு பயன்படுத்துங்கள், அதிகம் வேண்டாம்."
+],
+"Jangan isi dram terlalu padat.": [
+"Do not overfill the drum.",
+"滚筒勿塞得过满。",
+"டிரம்மை அதிகமாக நிரப்பாதீர்கள்."
+],
+"Jalankan kitaran Tub Clean sebulan sekali.": [
+"Run the Tub Clean cycle once a month.",
+"每月运行一次筒自洁程序。",
+"மாதம் ஒருமுறை Tub Clean சுழற்சியை இயக்குங்கள்."
+],
+"Biarkan pintu dan laci sabun terbuka sedikit selepas basuh.": [
+"Leave the door and detergent drawer slightly open after washing.",
+"洗后让门和洗涤剂盒微开。",
+"துவைத்த பின் கதவையும் சலவைத் தூள் அறையையும் சிறிது திறந்து வையுங்கள்."
+],
+"Bersihkan penapis pam dari semasa ke semasa.": [
+"Clean the pump filter from time to time.",
+"定期清洁排水泵过滤器。",
+"பம்ப் வடிகட்டியை அவ்வப்போது சுத்தம் செய்யுங்கள்."
+],
+"Sejukkan makanan panas sebelum disimpan.": [
+"Let hot food cool before storing it.",
+"热食放凉后再放入。",
+"சூடான உணவை ஆற வைத்த பின் சேமியுங்கள்."
+],
+"Jangan halang lubang udara di dalam peti.": [
+"Do not block the air vents inside.",
+"勿遮挡箱内出风口。",
+"உள்ளே உள்ள காற்றுத் துளைகளை மறைக்காதீர்கள்."
+],
+"Tinggalkan ruang di belakang dan sisi untuk pengudaraan.": [
+"Leave space behind and at the sides for ventilation.",
+"背后和两侧留出散热空间。",
+"காற்றோட்டத்துக்குப் பின்புறமும் பக்கங்களிலும் இடம் விடுங்கள்."
+],
+"Lap rak dan laci dengan kain lembut dan sabun lembut.": [
+"Wipe shelves and drawers with a soft cloth and mild soap.",
+"用软布和温和清洁剂擦拭层架与抽屉。",
+"மென்துணி மற்றும் லேசான சோப்பால் அலமாரிகளைத் துடையுங்கள்."
+],
+"Bersihkan getah pintu supaya rapat.": [
+"Clean the door seals so they close tightly.",
+"清洁门封条以保持密封。",
+"கதவு ரப்பர் இறுக்கமாக மூட அதைச் சுத்தம் செய்யுங்கள்."
+],
+"Jangan guna pencuci kasar atau peluntur.": [
+"Do not use abrasive cleaners or bleach.",
+"勿使用研磨性清洁剂或漂白剂。",
+"கடுமையான சுத்திகரிப்பான் அல்லது ப்ளீச் பயன்படுத்தாதீர்கள்."
+],
+"Kurangkan cahaya terus pada skrin.": [
+"Keep direct light off the screen.",
+"避免强光直射屏幕。",
+"திரையில் நேரடி ஒளி படுவதைக் குறையுங்கள்."
+],
+"Kemas kini perisian webOS apabila diminta.": [
+"Update webOS when prompted.",
+"按提示更新 webOS 软件。",
+"கேட்கும்போது webOS மென்பொருளைப் புதுப்பியுங்கள்."
+],
+"Matikan TV sebelum dibersihkan.": [
+"Turn the TV off before cleaning.",
+"清洁前关闭电视。",
+"சுத்தம் செய்யும் முன் டிவியை அணையுங்கள்."
+],
+"Lap skrin perlahan dengan kain mikrofiber kering.": [
+"Gently wipe the screen with a dry microfibre cloth.",
+"用干的超细纤维布轻擦屏幕。",
+"உலர்ந்த மைக்ரோஃபைபர் துணியால் திரையை மெதுவாகத் துடையுங்கள்."
+],
+"Jangan sembur cecair terus pada skrin.": [
+"Never spray liquid directly on the screen.",
+"切勿直接向屏幕喷液体。",
+"திரையில் நேரடியாகத் திரவம் தெளிக்காதீர்கள்."
+],
+"Buang sisa makanan sebelum disusun.": [
+"Scrape off food before loading.",
+"放入前先刮掉食物残渣。",
+"அடுக்கும் முன் உணவு மிச்சங்களை அகற்றுங்கள்."
+],
+"Guna sabun khas mesin basuh pinggan sahaja.": [
+"Use dishwasher detergent only.",
+"只使用洗碗机专用洗涤剂。",
+"பாத்திரம் கழுவும் இயந்திரத்துக்கான சோப்பை மட்டும் பயன்படுத்துங்கள்."
+],
+"Cuci penapis di bahagian bawah dengan kerap.": [
+"Clean the bottom filter regularly.",
+"经常清洗底部滤网。",
+"அடியில் உள்ள வடிகட்டியை அடிக்கடி கழுவுங்கள்."
+],
+"Periksa lubang lengan semburan supaya tidak tersumbat.": [
+"Check the spray arm holes are not blocked.",
+"检查喷淋臂孔是否堵塞。",
+"தெளிப்புக் கைத் துளைகள் அடைபடவில்லையா எனப் பாருங்கள்."
+],
+"Lap getah pintu dengan kain lembap.": [
+"Wipe the door seal with a damp cloth.",
+"用湿布擦拭门封条。",
+"கதவு ரப்பரை ஈரத் துணியால் துடையுங்கள்."
+],
+"Keluarkan barang dalam poket sebelum dikeringkan.": [
+"Empty pockets before drying.",
+"烘干前掏空口袋。",
+"உலர்த்தும் முன் பைகளில் உள்ளவற்றை எடுங்கள்."
+],
+"Bersihkan penapis lint selepas setiap kali guna.": [
+"Clean the lint filter after every use.",
+"每次使用后清洁线屑过滤网。",
+"ஒவ்வொரு முறையும் பஞ்சு வடிகட்டியைச் சுத்தம் செய்யுங்கள்."
+],
+"Kosongkan tangki air jika tidak disambung ke paip buang.": [
+"Empty the water tank if it is not connected to a drain.",
+"如未接排水管，请倒空水箱。",
+"வடிகால் குழாயுடன் இணைக்கப்படாவிட்டால் நீர்த் தொட்டியைக் காலி செய்யுங்கள்."
 ]
 }

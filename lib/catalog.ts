@@ -1,4 +1,5 @@
 import data from "@/data/catalog.json";
+import media from "@/data/media.json";
 import { t } from "./i18n";
 import { headline, type Plan, type Segment, type Service } from "./pricing";
 
@@ -20,7 +21,13 @@ export type Product = {
   plans: Service[];
 };
 
-export const products = data as unknown as Product[];
+const galleries = media as unknown as Record<string, { gallery: [string, string][]; videos: { id: string; title: string; by: string }[] }>;
+/** LG's own gallery replaces the single listing photo wherever LG publishes one. */
+export const products = (data as unknown as Product[]).map((p) => {
+  const photos = galleries[p.slug]?.gallery.map(([src]) => src);
+  return photos?.length ? { ...p, images: photos } : p;
+});
+export const pageVideos = (p: Product) => galleries[p.slug]?.videos ?? [];
 export const bySlug = (slug: string) => products.find((p) => p.slug === slug);
 
 /** Model code without colour or channel suffix. One listing per code; every SKU stays selectable inside it. */
@@ -36,16 +43,24 @@ export function size(p: Product): string[] {
   return [capacity, dimension && `${dimension[1]} mm ${t("(L x T x D)")}`].filter((x): x is string => Boolean(x));
 }
 
-/** Only categories that have a verified price are listed. */
-export const CATEGORIES = [
+/** Every LG Subscribe category (LG's own list and icons). Some have no published price yet. */
+export const CATEGORIES = ([
   ["refrigerators", "Refrigerators"],
-  ["washers", "Washer & dryers"],
-  ["water", "Water purifiers"],
-  ["air", "Air solutions"],
-  ["tv", "TV & entertainment"],
+  ["washers", "Washer & Dryers"],
+  ["water", "Water Purifiers"],
+  ["air-purifiers", "Air Purifiers"],
+  ["air-conditioners", "Air Conditioners"],
+  ["tv", "TVs"],
   ["dishwashers", "Dishwashers"],
-] as const;
-export const categoryName = (id: string) => CATEGORIES.find((c) => c[0] === id)?.[1] ?? id;
+  ["soundbars", "Soundbars"],
+  ["dehumidifiers", "Dehumidifiers"],
+  ["styler", "Styler"],
+  ["vacuum", "Vacuum Cleaners"],
+  ["microwave", "Microwave Ovens"],
+] as const).map(([id, label]) => ({ id: id as string, label: label as string }));
+export const inCategory = (p: Product, id: string) => id === "products" || p.category === id || p.kind === id;
+/** "air" covers purifiers and air conditioners; product pages link back to it. */
+export const categoryName = (id: string) => (id === "air" ? "Air solutions" : CATEGORIES.find((c) => c.id === id)?.label ?? id);
 
 export const serviceLabel = (s: string) =>
   t({

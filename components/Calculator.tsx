@@ -44,7 +44,7 @@ export default function Calculator({ cart, onChange, onAdd }: { cart: Item[]; on
   );
 
   return (
-    <section id="calculator" className="glass-bg py-24">
+    <section id="calculator" className="bg-mist py-24">
       <div className="wrap">
         <h2 className="h2">{t("Your selected combo")}</h2>
         <p className="mt-3 max-w-2xl text-graphite">{t("Tambah produk, pilih plan, dan lihat jumlah bulanan untuk setiap tempoh kontrak.")}</p>
@@ -53,7 +53,7 @@ export default function Calculator({ cart, onChange, onAdd }: { cart: Item[]; on
         {rentable.length === 0 && <p className="mt-3">{t("Tiada produk sewa sepadan dengan carian itu.")}</p>}
         <div className="mt-3 flex gap-3 overflow-x-auto pb-3" data-lenis-prevent-horizontal aria-label="Tambah produk ke combo">
           {rentable.map((p) => (
-            <button key={p.slug} onClick={() => onAdd(p.slug)} className="glass w-36 shrink-0 cursor-pointer p-3 text-left hover:outline-2 hover:outline-red">
+            <button key={p.slug} onClick={() => onAdd(p.slug)} className="rounded-2xl bg-white w-36 shrink-0 cursor-pointer p-3 text-left hover:outline-2 hover:outline-red">
               <span className="block rounded-lg bg-white p-1"><Photo src={p.images[0]} alt="" className="mx-auto h-20 w-full object-contain" /></span>
               <span className="mt-2 line-clamp-2 block text-xs font-bold">{p.name}</span>
               <span className="block truncate text-[11px] text-graphite">{p.model.split(".")[0]}</span>
@@ -64,12 +64,12 @@ export default function Calculator({ cart, onChange, onAdd }: { cart: Item[]; on
           ))}
         </div>
 
-        <div className="mt-6 grid items-start gap-6 lg:grid-cols-[1.25fr_1fr]">
+        <div className="mt-6 grid items-start gap-6 xl:grid-cols-[1.25fr_1fr]">
           <div className="space-y-3">
-            {lines.length === 0 && <p className="glass p-8 text-lg">{t("Belum ada produk. Tekan Tambah pada mana-mana produk di atas untuk mula mengira.")}</p>}
+            {lines.length === 0 && <p className="rounded-2xl bg-white p-8 text-lg">{t("Belum ada produk. Tekan Tambah pada mana-mana produk di atas untuk mula mengira.")}</p>}
             <AnimatePresence initial={false}>
               {lines.map((l) => (
-                <motion.div key={l.slug} layout initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, x: -30 }} className="glass flex gap-4 p-4">
+                <motion.div key={l.slug} layout initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, x: -30 }} className="rounded-2xl bg-white flex gap-4 p-4">
                   <Photo src={l.product.images[0]} alt="" className="size-20 shrink-0 rounded-lg bg-white object-contain sm:size-24" />
                   <div className="min-w-0 flex-1">
                     <p className="font-extrabold leading-tight">{l.product.name}</p>
@@ -101,7 +101,7 @@ export default function Calculator({ cart, onChange, onAdd }: { cart: Item[]; on
             </AnimatePresence>
           </div>
 
-          <div className="glass p-6 lg:sticky lg:top-20">
+          <div className="rounded-2xl bg-white p-6 xl:sticky xl:top-6">
             <p className="font-bold">{t("Selected products: {n}", { n: units })}</p>
             <p className="mt-4 text-sm text-graphite">{t("Estimated monthly total")}{timeline.length > 1 && `, ${range(timeline[0]).toLowerCase()}`}</p>
             <p aria-live="polite" className="text-6xl font-extrabold tracking-tight">{rm(timeline[0]?.total ?? 0)}</p>
