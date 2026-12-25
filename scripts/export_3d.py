@@ -1,12 +1,13 @@
-"""Web 3D model of the WashTower from the shop's own Blender script (repo vd-3d-produk-washer-tower-blender).
-usage (needs `pip install bpy`): python scripts/export_3d.py path/to/washer_tower.py public/3d/washtower.glb"""
-import os, sys
+"""Web 3D models from the shop's own Blender scripts (repo vd-3d-produk-washer-tower-blender).
+usage (needs `pip install bpy`): python scripts/export_3d.py path/to/washer_tower.py public/3d/washtower.glb
+                                 python scripts/export_3d.py path/to/fridge.py public/3d/fridge.glb"""
+import os, re, sys
 import bpy
 
 source, out = sys.argv[1], os.path.abspath(sys.argv[2])
-# Only the product: stop before the studio floor, lights, camera and render loop. Fewer segments on the tiny drum holes.
-code = open(source).read().split('# studio cinematic')[0].replace('n=48)', 'n=10)')
-sys.argv = ['washer_tower.py']
+# Only the product: stop before the neon sign, studio, lights and render loop. Fewer segments on the tiny drum holes.
+code = re.split('# studio cinematic|# ---- papan neon', open(source).read())[0].replace('n=48)', 'n=10)')
+sys.argv = ['model.py']
 exec(code, {'__file__': source, '__name__': 'model'})
 
 # Curves and lettering to meshes, modifiers applied, then one mesh per material so phones draw it quickly.

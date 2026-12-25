@@ -3,7 +3,7 @@
 import { createElement, useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { pageVideos, serviceLabel, wa, type Product } from "@/lib/catalog";
+import { manualUrl, pageVideos, serviceLabel, wa, type Product } from "@/lib/catalog";
 import { benefits, care, suits, supportUrl, videos, type Benefit, type Guide, type Phrase } from "@/lib/care";
 import { t } from "@/lib/i18n";
 
@@ -120,13 +120,16 @@ export function Guides({ product: p }: { product: Product }) {
         <p className="mt-6 text-sm text-graphite">{t("Belum ada video rasmi LG untuk bahagian ini.")}</p>
       )}
       <p className="mt-6 text-sm text-graphite">{t("Panduan ringkas sahaja. Manual pemilik untuk model anda sentiasa diutamakan.")}</p>
-      <a href={supportUrl(p)} target="_blank" rel="noopener" className="link mt-2 inline-block">{t("Manual, warranty dan sokongan di LG Malaysia")}</a>
+      <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-3">
+        {manualUrl(p) && <a href={manualUrl(p)!} target="_blank" rel="noopener" className="btn btn-ghost">{t("Manual pemilik model ini (Bahasa Inggeris)")}</a>}
+        <a href={supportUrl(p)} target="_blank" rel="noopener" className="link">{t("Manual, warranty dan sokongan di LG Malaysia")}</a>
+      </div>
     </section>
   );
 }
 
 // Only models for which the shop has built a 3D file. Add a line when a new one is made.
-const MODELS_3D: Record<string, string> = { "wt2520nhegr-abgreml": "3d/washtower.glb" };
+const MODELS_3D: Record<string, string> = { "wt2520nhegr-abgreml": "3d/washtower.glb", "gc-l257kqkr-aeprlml": "3d/fridge.glb" };
 
 export function Viewer3D({ product: p }: { product: Product }) {
   const file = MODELS_3D[p.slug];

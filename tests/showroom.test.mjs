@@ -13,7 +13,7 @@ const keys = (list) => list.map((x) => x[0]);
 
 test("every gallery and 3D file the site names exists on disk", () => {
   for (const [slug, m] of Object.entries(media)) for (const [src] of m.gallery) assert.ok(fs.existsSync(new URL(`../public/${src}`, import.meta.url)), `${slug} ${src}`);
-  assert.ok(fs.existsSync(new URL("../public/3d/washtower.glb", import.meta.url)));
+  for (const f of ["washtower", "fridge"]) assert.ok(fs.existsSync(new URL(`../public/3d/${f}.glb`, import.meta.url)), f);
 });
 
 test("only the four models LG publishes no photo for lack a gallery", () => {

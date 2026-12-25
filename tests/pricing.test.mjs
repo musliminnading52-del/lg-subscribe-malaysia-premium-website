@@ -5,6 +5,7 @@ import { headline, periods, schedule } from "../lib/pricing.ts";
 
 const db = JSON.parse(fs.readFileSync(new URL("../data/prices.json", import.meta.url)));
 const svc = (model) => Object.entries(db.find((r) => r.model === model).plans).map(([service, prices]) => ({ service, prices }));
+const enquiry = (p) => ["soundbars", "dehumidifiers", "styler", "vacuum", "microwave"].includes(p.kind) || p.model === "GC-L257KQKR.AEPRLML";
 const jan = Date.parse("2027-01-15T12:00:00+08:00");
 const april = Date.parse("2027-04-01T00:00:00+08:00");
 const purifier = svc("AS60GHBT0.AML");
@@ -37,7 +38,8 @@ test("every model in the price card has a headline price", () => {
 test("the website lists every price card model, and every listing has a price", () => {
   const catalog = JSON.parse(fs.readFileSync(new URL("../data/catalog.json", import.meta.url)));
   for (const r of db) assert.ok(catalog.some((p) => p.model === r.model && p.plans.length), r.model);
-  for (const p of catalog) assert.ok(p.plans.length || p.cash, p.model);
+  // Only the enquiry listings (no published price) may have none; they must not invent one.
+  for (const p of catalog) assert.ok(p.plans.length || p.cash || enquiry(p), p.model);
   assert.equal(new Set(catalog.map((p) => p.slug)).size, catalog.length);
 });
 
@@ -61,7 +63,8 @@ test("no SKU is listed twice, and SKUs sharing a model code belong to one catego
 
 test("only air and water purifiers carry a cash price", () => {
   const catalog = JSON.parse(fs.readFileSync(new URL("../data/catalog.json", import.meta.url)));
-  for (const p of catalog.filter((p) => p.kind !== "water" && p.kind !== "air-purifiers")) {
+  for (const p of catalog.filter(enquiry)) assert.ok(!p.plans.length && !p.cash && !p.was, p.model);
+  for (const p of catalog.filter((p) => !enquiry(p) && p.kind !== "water" && p.kind !== "air-purifiers")) {
     assert.ok(!p.cash && !p.was && p.plans.length && !p.plans.some((s) => s.prices.outright), p.model);
   }
 });

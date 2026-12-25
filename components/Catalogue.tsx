@@ -52,7 +52,7 @@ export default function Catalogue({ route, onAdd, cart }: { route: string; onAdd
     <section id="products" className="min-h-svh bg-mist pb-16 pt-24 lg:pt-10">
       <div className="wrap">
       <h1 className="h2">{category === "products" ? t("LG Subscribe: semua produk") : t(categoryName(category))}</h1>
-      {category === "products" ? <p className="mt-3 max-w-2xl text-graphite">{t("{m} model ({s} SKU) dengan harga sewa bulanan. Harga cash untuk air purifier dan water purifier sahaja.", { m: models.length, s: products.length })}</p>
+      {category === "products" ? <p className="mt-3 max-w-2xl text-graphite">{t("{m} model ({s} SKU) dengan harga sewa bulanan. Harga cash untuk air purifier dan water purifier sahaja.", { m: models.filter((x) => x.plans.length).length, s: products.filter((x) => x.plans.length).length })}</p>
         : sizes && <p className="mt-3 max-w-2xl text-graphite">{t(sizes)}</p>}
 
       <nav aria-label={t("Kategori")} className="mt-8 flex gap-2 overflow-x-auto pb-2" data-lenis-prevent-horizontal>
@@ -114,6 +114,11 @@ export default function Catalogue({ route, onAdd, cart }: { route: string; onAdd
                         {price ? <>{price.label}: <b className="text-base">{price.from ? t("dari {a}", { a: rm(price.amount) }) : rm(price.amount)}</b></> : t("Harga cash: tanya kami")}
                       </p>
                     )}
+                  </>
+                ) : !p.cash ? (
+                  <>
+                    <p className="text-2xl font-extrabold">{t("Tanya harga")}</p>
+                    <p className="mt-1 min-h-10 text-sm">{t("Harga sewa belum diterbitkan untuk model ini.")}</p>
                   </>
                 ) : (
                   <>
