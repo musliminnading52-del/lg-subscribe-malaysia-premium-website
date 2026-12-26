@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   title: "LG Subscribe Kota Bharu",
   description: "Langgan peralatan rumah LG dengan bayaran bulanan. Kira harga combo dan WhatsApp LG Senior Manager di Lotus Kota Bharu.",
   // The picture and text shown when the link is pasted into WhatsApp, Facebook and similar.
-  metadataBase: new URL("https://lg-subscribe-kota-bharu.netlify.app"),
+  metadataBase: new URL(process.env.SITE_URL ?? "https://lg-subscribe-kota-bharu.netlify.app"),
   openGraph: {
     title: "LG Subscribe Kota Bharu",
     description: "Perkakas LG dengan bayaran bulanan. Lawati kami di Lotus Kota Bharu atau WhatsApp Ahmad Hanafi.",

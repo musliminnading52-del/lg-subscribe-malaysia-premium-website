@@ -6,6 +6,7 @@ LG Subscribe Kota Bharu: digital showroom. Audit and open items: `docs/UPGRADE-P
     npm run dev      # local preview
     npm test         # price rules
     npm run build    # static site in out/, deploy to any static host
+    bash scripts/pages.sh   # build and publish to GitHub Pages
 
 ## Update prices and products
     pip install pdfplumber pillow
